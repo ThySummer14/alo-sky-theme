@@ -52,8 +52,8 @@ const AsciiButton: React.FC<AsciiButtonProps> = ({
       }}
       onMouseEnter={(e) => {
         if (!disabled) {
-          e.currentTarget.style.backgroundColor = 'var(--text-primary)';
-          e.currentTarget.style.color = 'var(--bg-primary)';
+          e.currentTarget.style.backgroundColor = 'var(--bg-elevated)';
+          e.currentTarget.style.color = 'var(--accent-gold)';
         }
       }}
       onMouseLeave={(e) => {
@@ -70,12 +70,12 @@ const AsciiButton: React.FC<AsciiButtonProps> = ({
       }}
       onMouseUp={(e) => {
         if (!disabled) {
-          e.currentTarget.style.backgroundColor = 'var(--text-primary)';
-          e.currentTarget.style.color = 'var(--bg-primary)';
+          e.currentTarget.style.backgroundColor = 'var(--bg-elevated)';
+          e.currentTarget.style.color = 'var(--accent-gold)';
         }
       }}
     >
-      [  {children}  ]
+      [ {children} ]
     </button>
   );
 };
