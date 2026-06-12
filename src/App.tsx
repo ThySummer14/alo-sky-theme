@@ -80,7 +80,7 @@ function App() {
       <nav
         style={{
           height: '48px',
-          borderBottom: '1px solid var(--border-primary)',
+          borderBottom: '1px solid var(--border-strong)',
           padding: '0 32px',
           display: 'flex',
           justifyContent: 'space-between',
@@ -287,7 +287,7 @@ function App() {
           right: 0,
           padding: 'var(--space-3) var(--space-6)',
           backgroundColor: 'var(--bg-secondary)',
-          borderTop: '1px solid var(--border-primary)',
+          borderTop: '1px solid var(--border-strong)',
           color: 'var(--text-secondary)',
           fontFamily: 'var(--font-mono)',
           fontSize: '12px',

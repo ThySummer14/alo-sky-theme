@@ -59,7 +59,7 @@ const TaskColumn: React.FC<TaskColumnProps> = ({ date, column, tasks, title, dat
       className="task-column"
       style={{
         border: isToday
-          ? '2px solid var(--accent-gold)'
+          ? '1px solid var(--accent-gold)'
           : '1px solid var(--border-primary)',
         backgroundColor: 'var(--bg-secondary)',
         minWidth: 'var(--task-column-width, 140px)',
@@ -73,8 +73,8 @@ const TaskColumn: React.FC<TaskColumnProps> = ({ date, column, tasks, title, dat
         className="task-column-header"
         style={{
           padding: 'var(--space-2) var(--space-3)',
-          borderBottom: '1px solid var(--border-primary)',
-          backgroundColor: isToday ? 'rgba(160, 128, 64, 0.08)' : 'transparent',
+          borderBottom: '1px solid var(--border-strong)',
+          backgroundColor: isToday ? 'rgba(203, 167, 79, 0.12)' : 'transparent',
           textAlign: 'center',
         }}
       >
@@ -110,7 +110,7 @@ const TaskColumn: React.FC<TaskColumnProps> = ({ date, column, tasks, title, dat
         className="task-column-footer"
         style={{
           padding: 'var(--space-2) var(--space-3)',
-          borderTop: '1px solid var(--border-primary)',
+          borderTop: '1px solid var(--border-strong)',
         }}
       >
         {isAdding ? (
