@@ -145,11 +145,11 @@ const DataBackupRitual: React.FC = () => {
             onClick={() => setExportMode('full')}
             className="font-caption"
             style={{
-              background: exportMode === 'full' ? 'var(--bg-tertiary)' : 'none',
+              background: exportMode === 'full' ? 'var(--bg-secondary)' : 'none',
               border: '1px solid var(--border-primary)',
               color: exportMode === 'full' ? 'var(--text-primary)' : 'var(--text-muted)',
               cursor: 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               padding: '2px var(--space-2)',
               fontSize: '11px',
             }}
@@ -160,11 +160,11 @@ const DataBackupRitual: React.FC = () => {
             onClick={() => setExportMode('highValue')}
             className="font-caption"
             style={{
-              background: exportMode === 'highValue' ? 'var(--bg-tertiary)' : 'none',
+              background: exportMode === 'highValue' ? 'var(--bg-secondary)' : 'none',
               border: '1px solid var(--border-primary)',
               color: exportMode === 'highValue' ? 'var(--text-primary)' : 'var(--text-muted)',
               cursor: 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               padding: '2px var(--space-2)',
               fontSize: '11px',
             }}
@@ -182,7 +182,7 @@ const DataBackupRitual: React.FC = () => {
               border: '1px solid var(--border-primary)',
               color: 'var(--text-secondary)',
               cursor: 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               textTransform: 'uppercase',
               padding: 'var(--space-1) var(--space-3)',
               filter: sepiaActive ? 'sepia(1)' : 'none',
@@ -199,7 +199,7 @@ const DataBackupRitual: React.FC = () => {
               border: '1px solid var(--border-primary)',
               color: 'var(--text-secondary)',
               cursor: 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               textTransform: 'uppercase',
               padding: 'var(--space-1) var(--space-3)',
             }}

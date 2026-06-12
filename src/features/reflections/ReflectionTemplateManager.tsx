@@ -39,7 +39,7 @@ const ReflectionTemplateManager: React.FC = () => {
           border: 'none',
           color: 'var(--text-secondary)',
           cursor: 'pointer',
-          fontFamily: 'var(--font-mono)',
+          fontFamily: 'var(--font-sans)',
           padding: 'var(--space-1) var(--space-2)',
           textTransform: 'uppercase',
           transition: `background-color var(--duration-instant) var(--ease-instant), color var(--duration-instant) var(--ease-instant)`,

@@ -8,7 +8,7 @@ import AsciiBox from '../../components/AsciiBox';
 import type { HabitColor } from '../../types';
 
 const COLOR_CSS: Record<HabitColor, string> = {
-  gold: 'var(--accent-gold)',
+  gold: 'var(--accent-sky)',
   green: 'var(--accent-success)',
   blue: '#5a7a9a',
   red: 'var(--accent-danger)',
@@ -113,7 +113,7 @@ const HabitTrackerPanel: React.FC = () => {
                       {streak > 0 && (
                         <span
                           className="font-caption"
-                          style={{ color: 'var(--accent-gold)' }}
+                          style={{ color: 'var(--accent-sky)' }}
                         >
                           🔥 {streak}
                         </span>
@@ -126,7 +126,7 @@ const HabitTrackerPanel: React.FC = () => {
                           border: 'none',
                           color: isCompletedToday ? 'var(--accent-success)' : 'var(--text-secondary)',
                           cursor: 'pointer',
-                          fontFamily: 'var(--font-mono)',
+                          fontFamily: 'var(--font-sans)',
                           padding: '0',
                           transition: 'color var(--duration-instant)',
                         }}
@@ -142,7 +142,7 @@ const HabitTrackerPanel: React.FC = () => {
                           border: 'none',
                           color: 'var(--accent-danger)',
                           cursor: 'pointer',
-                          fontFamily: 'var(--font-mono)',
+                          fontFamily: 'var(--font-sans)',
                           padding: '0 var(--space-1)',
                         }}
                         title="删除"
@@ -177,7 +177,7 @@ const HabitTrackerPanel: React.FC = () => {
                           style={{
                             padding: '2px',
                             color: completed ? COLOR_CSS[habit.color] : 'var(--text-secondary)',
-                            backgroundColor: isTodayCell ? 'var(--bg-tertiary)' : 'transparent',
+                            backgroundColor: isTodayCell ? 'var(--bg-secondary)' : 'transparent',
                             fontWeight: isTodayCell ? 600 : 400,
                           }}
                         >
@@ -210,13 +210,13 @@ const HabitTrackerPanel: React.FC = () => {
               border: '1px solid var(--border-primary)',
               color: 'var(--text-secondary)',
               cursor: 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               padding: 'var(--space-1) var(--space-3)',
               transition: 'all var(--duration-instant)',
             }}
             onMouseEnter={(e) => {
-              e.currentTarget.style.borderColor = 'var(--accent-gold)';
-              e.currentTarget.style.color = 'var(--accent-gold)';
+              e.currentTarget.style.borderColor = 'var(--accent-sky)';
+              e.currentTarget.style.color = 'var(--accent-sky)';
             }}
             onMouseLeave={(e) => {
               e.currentTarget.style.borderColor = 'var(--border-primary)';

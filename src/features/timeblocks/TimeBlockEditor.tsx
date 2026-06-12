@@ -109,7 +109,7 @@ const TimeBlockEditor: React.FC<TimeBlockEditorProps> = ({ isOpen, onClose, onSa
         <div
           className="font-h2"
           style={{
-            color: 'var(--accent-gold)',
+            color: 'var(--accent-sky)',
             marginBottom: 'var(--space-4)',
             borderBottom: '1px solid var(--border-primary)',
             paddingBottom: 'var(--space-2)',
@@ -133,7 +133,7 @@ const TimeBlockEditor: React.FC<TimeBlockEditorProps> = ({ isOpen, onClose, onSa
                 background: 'transparent',
                 border: '1px solid var(--border-primary)',
                 color: 'var(--text-primary)',
-                fontFamily: 'var(--font-mono)',
+                fontFamily: 'var(--font-sans)',
                 padding: 'var(--space-1) var(--space-2)',
                 width: '100%',
                 outline: 'none',
@@ -153,7 +153,7 @@ const TimeBlockEditor: React.FC<TimeBlockEditorProps> = ({ isOpen, onClose, onSa
                 background: 'transparent',
                 border: '1px solid var(--border-primary)',
                 color: 'var(--text-primary)',
-                fontFamily: 'var(--font-mono)',
+                fontFamily: 'var(--font-sans)',
                 padding: 'var(--space-1) var(--space-2)',
                 width: '100%',
                 outline: 'none',
@@ -177,13 +177,13 @@ const TimeBlockEditor: React.FC<TimeBlockEditorProps> = ({ isOpen, onClose, onSa
             style={{
               background: 'transparent',
               border: 'none',
-              borderBottom: '1px solid var(--accent-gold)',
+              borderBottom: '1px solid var(--accent-sky)',
               color: 'var(--text-primary)',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               padding: 'var(--space-1) 0',
               width: '100%',
               outline: 'none',
-              caretColor: 'var(--accent-gold)',
+              caretColor: 'var(--accent-sky)',
             }}
           />
         </div>
@@ -202,7 +202,7 @@ const TimeBlockEditor: React.FC<TimeBlockEditorProps> = ({ isOpen, onClose, onSa
                 background: 'var(--bg-primary)',
                 border: '1px solid var(--border-primary)',
                 color: 'var(--text-primary)',
-                fontFamily: 'var(--font-mono)',
+                fontFamily: 'var(--font-sans)',
                 padding: 'var(--space-1) var(--space-2)',
                 width: '100%',
                 outline: 'none',
@@ -228,7 +228,7 @@ const TimeBlockEditor: React.FC<TimeBlockEditorProps> = ({ isOpen, onClose, onSa
               border: '1px solid var(--border-primary)',
               color: 'var(--text-secondary)',
               cursor: 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               padding: 'var(--space-1) var(--space-3)',
             }}
           >
@@ -238,11 +238,11 @@ const TimeBlockEditor: React.FC<TimeBlockEditorProps> = ({ isOpen, onClose, onSa
             onClick={handleSubmit}
             className="font-body"
             style={{
-              background: 'var(--accent-gold)',
-              border: '1px solid var(--accent-gold)',
+              background: 'var(--accent-sky)',
+              border: '1px solid var(--accent-sky)',
               color: 'var(--bg-primary)',
               cursor: 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               padding: 'var(--space-1) var(--space-3)',
             }}
           >

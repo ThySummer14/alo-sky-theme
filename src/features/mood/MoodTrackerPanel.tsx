@@ -60,7 +60,7 @@ const MoodTrackerPanel: React.FC = () => {
             <label className="font-caption" style={{ color: 'var(--text-secondary)' }}>
               心情
             </label>
-            <span className="font-mono-data" style={{ color: 'var(--accent-gold)' }}>
+            <span className="font-mono-data" style={{ color: 'var(--accent-sky)' }}>
               {mood}/10 — {moodLabel(mood)}
             </span>
           </div>
@@ -70,7 +70,7 @@ const MoodTrackerPanel: React.FC = () => {
             max={10}
             value={mood}
             onChange={(e) => setMood(Number(e.target.value))}
-            style={{ width: '100%', accentColor: 'var(--accent-gold)' }}
+            style={{ width: '100%', accentColor: 'var(--accent-sky)' }}
           />
         </div>
 
@@ -106,11 +106,11 @@ const MoodTrackerPanel: React.FC = () => {
               border: 'none',
               borderBottom: '1px solid var(--border-primary)',
               color: 'var(--text-primary)',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               padding: 'var(--space-1) 0',
               width: '100%',
               outline: 'none',
-              caretColor: 'var(--accent-gold)',
+              caretColor: 'var(--accent-sky)',
             }}
           />
         </div>
@@ -121,11 +121,11 @@ const MoodTrackerPanel: React.FC = () => {
             onClick={handleSave}
             className="font-body"
             style={{
-              background: saved ? 'var(--accent-success)' : 'var(--accent-gold)',
-              border: `1px solid ${saved ? 'var(--accent-success)' : 'var(--accent-gold)'}`,
+              background: saved ? 'var(--accent-success)' : 'var(--accent-sky)',
+              border: `1px solid ${saved ? 'var(--accent-success)' : 'var(--accent-sky)'}`,
               color: 'var(--bg-primary)',
               cursor: 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               padding: 'var(--space-1) var(--space-3)',
               transition: 'all var(--duration-instant)',
             }}
@@ -141,7 +141,7 @@ const MoodTrackerPanel: React.FC = () => {
                 border: 'none',
                 color: 'var(--accent-danger)',
                 cursor: 'pointer',
-                fontFamily: 'var(--font-mono)',
+                fontFamily: 'var(--font-sans)',
               }}
             >
               [删除今日记录]

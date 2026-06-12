@@ -130,13 +130,13 @@ const TaskCard: React.FC<TaskCardProps> = ({ task }) => {
             style={{
               background: 'transparent',
               border: 'none',
-              borderBottom: '1px solid var(--accent-gold)',
+              borderBottom: '1px solid var(--accent-sky)',
               color: 'var(--text-primary)',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               padding: '0 var(--space-1)',
               width: '100%',
               outline: 'none',
-              caretColor: 'var(--accent-gold)',
+              caretColor: 'var(--accent-sky)',
             }}
           />
           <div style={{ display: 'flex', gap: 'var(--space-2)', alignItems: 'center' }}>
@@ -149,7 +149,7 @@ const TaskCard: React.FC<TaskCardProps> = ({ task }) => {
                 background: 'var(--bg-secondary)',
                 border: '1px solid var(--border-primary)',
                 color: 'var(--text-primary)',
-                fontFamily: 'var(--font-mono)',
+                fontFamily: 'var(--font-sans)',
                 padding: '2px var(--space-1)',
                 outline: 'none',
                 cursor: 'pointer',
@@ -182,7 +182,7 @@ const TaskCard: React.FC<TaskCardProps> = ({ task }) => {
                   background: 'var(--bg-secondary)',
                   border: '1px solid var(--border-primary)',
                   color: 'var(--text-primary)',
-                  fontFamily: 'var(--font-mono)',
+                  fontFamily: 'var(--font-sans)',
                   padding: '2px var(--space-1)',
                   width: '60px',
                   outline: 'none',
@@ -211,17 +211,17 @@ const TaskCard: React.FC<TaskCardProps> = ({ task }) => {
             )}{' '}
             {task.content}
             {ability && task.abilityPoints && (
-              <span className="font-caption" style={{ color: 'var(--accent-gold)', marginLeft: 'var(--space-2)' }}>
+              <span className="font-caption" style={{ color: 'var(--accent-sky)', marginLeft: 'var(--space-2)' }}>
                 [{ability.name} +{task.abilityPoints}]
               </span>
             )}
             {task.migratedFrom && (
-              <span className="font-caption" style={{ color: 'var(--accent-gold)', marginLeft: 'var(--space-2)' }}>
+              <span className="font-caption" style={{ color: 'var(--accent-sky)', marginLeft: 'var(--space-2)' }}>
                 ⤴ 来自昨日
               </span>
             )}
             {task.source === 'kr' && (
-              <span className="font-caption" style={{ color: 'var(--accent-gold)', marginLeft: 'var(--space-2)' }}>
+              <span className="font-caption" style={{ color: 'var(--accent-sky)', marginLeft: 'var(--space-2)' }}>
                 [KR]
               </span>
             )}
@@ -243,7 +243,7 @@ const TaskCard: React.FC<TaskCardProps> = ({ task }) => {
                 border: 'none',
                 color: 'var(--text-secondary)',
                 cursor: 'pointer',
-                fontFamily: 'var(--font-mono)',
+                fontFamily: 'var(--font-sans)',
                 padding: '0 var(--space-1)',
                 transition: `color var(--duration-instant) var(--ease-instant)`,
               }}
@@ -268,7 +268,7 @@ const TaskCard: React.FC<TaskCardProps> = ({ task }) => {
                 border: 'none',
                 color: 'var(--accent-danger)',
                 cursor: 'pointer',
-                fontFamily: 'var(--font-mono)',
+                fontFamily: 'var(--font-sans)',
                 padding: '0 var(--space-1)',
                 transition: `color var(--duration-instant) var(--ease-instant)`,
               }}
@@ -284,27 +284,6 @@ const TaskCard: React.FC<TaskCardProps> = ({ task }) => {
           </span>
         </div>
       )}
-      <style>{`
-        .task-card {
-          padding: 0 var(--space-2);
-          margin-bottom: var(--space-1);
-          border: 1px solid var(--border-primary);
-          background-color: var(--bg-tertiary);
-          cursor: grab;
-          transition: background-color var(--duration-instant) var(--ease-instant),
-                      border-color var(--duration-instant) var(--ease-instant);
-        }
-        .task-card:hover {
-          background-color: var(--bg-secondary);
-          border-color: var(--border-hover);
-        }
-        .task-card:active {
-          cursor: grabbing;
-        }
-        .hidden {
-          display: none !important;
-        }
-      `}</style>
     </div>
   );
 };

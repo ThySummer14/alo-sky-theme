@@ -127,7 +127,7 @@ const DataHealthPanel: React.FC = () => {
             border: '1px solid var(--border-primary)',
             color: 'var(--text-secondary)',
             cursor: checking ? 'not-allowed' : 'pointer',
-            fontFamily: 'var(--font-mono)',
+            fontFamily: 'var(--font-sans)',
             textTransform: 'uppercase',
             padding: 'var(--space-1) var(--space-3)',
             opacity: checking ? 0.5 : 1,

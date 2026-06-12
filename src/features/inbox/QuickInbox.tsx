@@ -55,7 +55,7 @@ const DraggableInboxItem: React.FC<DraggableInboxItemProps> = ({ item, onDelete 
           border: 'none',
           color: 'var(--accent-danger)',
           cursor: 'pointer',
-          fontFamily: 'var(--font-mono)',
+          fontFamily: 'var(--font-sans)',
           padding: '2px var(--space-1)',
           transition: 'color var(--duration-instant)',
         }}
@@ -98,10 +98,10 @@ const QuickInbox: React.FC = () => {
             border: 'none',
             borderBottom: '1px solid var(--border-primary)',
             color: 'var(--text-primary)',
-            fontFamily: 'var(--font-mono)',
+            fontFamily: 'var(--font-sans)',
             padding: 'var(--space-2) 0',
             outline: 'none',
-            caretColor: 'var(--accent-gold)',
+            caretColor: 'var(--accent-sky)',
           }}
         />
 

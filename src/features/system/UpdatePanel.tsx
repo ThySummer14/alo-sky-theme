@@ -57,7 +57,7 @@ const UpdatePanel: React.FC = () => {
           {systemCopy.update.currentVersion}：
           <span
             className="font-mono-data"
-            style={{ color: 'var(--accent-gold)', marginLeft: 'var(--space-2)' }}
+            style={{ color: 'var(--accent-sky)', marginLeft: 'var(--space-2)' }}
           >
             {toMonksCalendar(version)}
           </span>
@@ -73,7 +73,7 @@ const UpdatePanel: React.FC = () => {
               border: '1px solid var(--border-primary)',
               color: 'var(--text-secondary)',
               cursor: status === 'checking' ? 'wait' : 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               textTransform: 'uppercase',
               padding: 'var(--space-1) var(--space-3)',
               opacity: status === 'checking' ? 0.6 : 1,
@@ -91,7 +91,7 @@ const UpdatePanel: React.FC = () => {
             style={{
               color:
                 status === 'has-update'
-                  ? 'var(--accent-gold)'
+                  ? 'var(--accent-sky)'
                   : status === 'error'
                   ? 'var(--accent-danger)'
                   : 'var(--text-secondary)',
@@ -114,7 +114,7 @@ const UpdatePanel: React.FC = () => {
                   href={latestUrl}
                   target="_blank"
                   rel="noreferrer"
-                  style={{ color: 'var(--accent-gold)', textDecoration: 'underline' }}
+                  style={{ color: 'var(--accent-sky)', textDecoration: 'underline' }}
                   className="font-caption"
                 >
                   {systemCopy.update.downloadUrl}
@@ -128,7 +128,7 @@ const UpdatePanel: React.FC = () => {
                   href={latestUrl}
                   target="_blank"
                   rel="noreferrer"
-                  style={{ color: 'var(--accent-gold)', textDecoration: 'underline' }}
+                  style={{ color: 'var(--accent-sky)', textDecoration: 'underline' }}
                   className="font-caption"
                 >
                   手动查看

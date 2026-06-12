@@ -64,7 +64,7 @@ const TaskBoard: React.FC = () => {
             border: '1px solid var(--border-primary)',
             color: 'var(--text-secondary)',
             cursor: 'pointer',
-            fontFamily: 'var(--font-mono)',
+            fontFamily: 'var(--font-sans)',
             padding: 'var(--space-1) var(--space-3)',
             transition: 'color var(--duration-instant), border-color var(--duration-instant)',
           }}
@@ -79,7 +79,7 @@ const TaskBoard: React.FC = () => {
         >
           {aloCopy.actions.prevWeek}
         </button>
-        <span className="font-h3" style={{ color: 'var(--accent-gold)' }}>
+        <span className="font-h3" style={{ color: 'var(--accent-sky)' }}>
           {format(new Date(weekStart), 'yyyy年M月d日')} — {format(addDays(new Date(weekStart), 6), 'M月d日')}
         </span>
         <button
@@ -90,7 +90,7 @@ const TaskBoard: React.FC = () => {
             border: '1px solid var(--border-primary)',
             color: 'var(--text-secondary)',
             cursor: 'pointer',
-            fontFamily: 'var(--font-mono)',
+            fontFamily: 'var(--font-sans)',
             padding: 'var(--space-1) var(--space-3)',
             transition: 'color var(--duration-instant), border-color var(--duration-instant)',
           }}
@@ -111,10 +111,10 @@ const TaskBoard: React.FC = () => {
             className="font-caption"
             style={{
               background: 'none',
-              border: '1px solid var(--accent-gold)',
-              color: 'var(--accent-gold)',
+              border: '1px solid var(--accent-sky)',
+              color: 'var(--accent-sky)',
               cursor: 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               padding: 'var(--space-1) var(--space-3)',
             }}
           >

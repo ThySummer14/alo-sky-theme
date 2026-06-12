@@ -23,7 +23,7 @@ const ManualPanel: React.FC = () => {
                 border: '1px solid var(--border-primary)',
                 color: 'var(--text-secondary)',
                 cursor: 'pointer',
-                fontFamily: 'var(--font-mono)',
+                fontFamily: 'var(--font-sans)',
                 textTransform: 'uppercase',
                 padding: 'var(--space-1) var(--space-3)',
               }}
@@ -36,7 +36,7 @@ const ManualPanel: React.FC = () => {
                 e.currentTarget.style.color = 'var(--text-secondary)';
               }}
               onMouseDown={(e) => {
-                e.currentTarget.style.backgroundColor = 'var(--accent-gold)';
+                e.currentTarget.style.backgroundColor = 'var(--accent-sky)';
                 e.currentTarget.style.color = 'var(--bg-primary)';
               }}
               onMouseUp={(e) => {

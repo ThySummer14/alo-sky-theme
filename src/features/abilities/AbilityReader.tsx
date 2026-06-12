@@ -130,7 +130,7 @@ const AbilityReader: React.FC = () => {
               cx={p.x}
               cy={p.y}
               r="4"
-              fill="var(--accent-gold)"
+              fill="var(--accent-sky)"
               stroke="var(--bg-primary)"
               strokeWidth="1.5"
             />
@@ -148,7 +148,7 @@ const AbilityReader: React.FC = () => {
               style={{
                 fontSize: '10px',
                 fill: 'var(--text-secondary)',
-                fontFamily: 'var(--font-mono)',
+                fontFamily: 'var(--font-sans)',
               }}
             >
               {l.label}
@@ -178,7 +178,7 @@ const AbilityReader: React.FC = () => {
               }}
             >
               <span>{l.label}</span>
-              <span style={{ color: 'var(--accent-gold)' }}>
+              <span style={{ color: 'var(--accent-sky)' }}>
                 {l.value}/{l.max}
               </span>
             </div>

@@ -89,7 +89,7 @@ const DraggableKR: React.FC<DraggableKRProps> = ({
         {kr.completed ? '☑' : '☐'} {kr.content}
       </span>
       {kr.scheduled && (
-        <span className="font-caption" style={{ color: 'var(--accent-gold)' }}>
+        <span className="font-caption" style={{ color: 'var(--accent-sky)' }}>
           [→]
         </span>
       )}
@@ -104,12 +104,12 @@ const DraggableKR: React.FC<DraggableKRProps> = ({
           style={{
             background: 'transparent',
             border: 'none',
-            borderBottom: '1px solid var(--accent-gold)',
+            borderBottom: '1px solid var(--accent-sky)',
             color: 'var(--text-primary)',
-            fontFamily: 'var(--font-mono)',
+            fontFamily: 'var(--font-sans)',
             outline: 'none',
             flex: 1,
-            caretColor: 'var(--accent-gold)',
+            caretColor: 'var(--accent-sky)',
           }}
         />
       ) : (
@@ -126,7 +126,7 @@ const DraggableKR: React.FC<DraggableKRProps> = ({
               border: 'none',
               color: 'var(--text-secondary)',
               cursor: 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               padding: '0 var(--space-1)',
             }}
             onMouseEnter={(e) => { e.currentTarget.style.color = 'var(--text-primary)'; }}
@@ -145,7 +145,7 @@ const DraggableKR: React.FC<DraggableKRProps> = ({
               border: 'none',
               color: 'var(--accent-danger)',
               cursor: 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               padding: '0 var(--space-1)',
             }}
             onMouseEnter={(e) => { e.currentTarget.style.color = 'var(--text-primary)'; }}
@@ -258,7 +258,7 @@ const OKRPanel: React.FC = () => {
                 }}
                 onClick={() => toggleCollapse(obj.id)}
               >
-                <span style={{ color: 'var(--accent-gold)', whiteSpace: 'nowrap' }}>
+                <span style={{ color: 'var(--accent-sky)', whiteSpace: 'nowrap' }}>
                   {isCollapsed ? '▸' : '▾'} O：
                 </span>
                 {isEditingObj ? (
@@ -278,12 +278,12 @@ const OKRPanel: React.FC = () => {
                     style={{
                       background: 'transparent',
                       border: 'none',
-                      borderBottom: '1px solid var(--accent-gold)',
+                      borderBottom: '1px solid var(--accent-sky)',
                       color: 'var(--text-primary)',
-                      fontFamily: 'var(--font-mono)',
+                      fontFamily: 'var(--font-sans)',
                       outline: 'none',
                       flex: 1,
-                      caretColor: 'var(--accent-gold)',
+                      caretColor: 'var(--accent-sky)',
                     }}
                     onClick={(e) => e.stopPropagation()}
                   />
@@ -306,7 +306,7 @@ const OKRPanel: React.FC = () => {
                         border: 'none',
                         color: 'var(--text-secondary)',
                         cursor: 'pointer',
-                        fontFamily: 'var(--font-mono)',
+                        fontFamily: 'var(--font-sans)',
                         padding: '0 var(--space-1)',
                       }}
                       onMouseEnter={(e) => { e.currentTarget.style.color = 'var(--text-primary)'; }}
@@ -325,7 +325,7 @@ const OKRPanel: React.FC = () => {
                         border: 'none',
                         color: 'var(--accent-danger)',
                         cursor: 'pointer',
-                        fontFamily: 'var(--font-mono)',
+                        fontFamily: 'var(--font-sans)',
                         padding: '0 var(--space-1)',
                       }}
                       onMouseEnter={(e) => { e.currentTarget.style.color = 'var(--text-primary)'; }}
@@ -376,12 +376,12 @@ const OKRPanel: React.FC = () => {
                         style={{
                           background: 'transparent',
                           border: 'none',
-                          borderBottom: '1px solid var(--accent-gold)',
+                          borderBottom: '1px solid var(--accent-sky)',
                           color: 'var(--text-primary)',
-                          fontFamily: 'var(--font-mono)',
+                          fontFamily: 'var(--font-sans)',
                           outline: 'none',
                           flex: 1,
-                          caretColor: 'var(--accent-gold)',
+                          caretColor: 'var(--accent-sky)',
                         }}
                       />
                     </div>
@@ -394,12 +394,12 @@ const OKRPanel: React.FC = () => {
                         border: 'none',
                         color: 'var(--text-muted)',
                         cursor: 'pointer',
-                        fontFamily: 'var(--font-mono)',
+                        fontFamily: 'var(--font-sans)',
                         paddingLeft: 'var(--space-4)',
                         textAlign: 'left',
                         transition: 'color var(--duration-instant)',
                       }}
-                      onMouseEnter={(e) => { e.currentTarget.style.color = 'var(--accent-gold)'; }}
+                      onMouseEnter={(e) => { e.currentTarget.style.color = 'var(--accent-sky)'; }}
                       onMouseLeave={(e) => { e.currentTarget.style.color = 'var(--text-muted)'; }}
                     >
                       └ [+ 添加 KR]
@@ -414,7 +414,7 @@ const OKRPanel: React.FC = () => {
         {/* Add Objective */}
         {isAddingObj ? (
           <div style={{ display: 'flex', gap: 'var(--space-2)', alignItems: 'center' }}>
-            <span className="font-body" style={{ color: 'var(--accent-gold)', whiteSpace: 'nowrap' }}>
+            <span className="font-body" style={{ color: 'var(--accent-sky)', whiteSpace: 'nowrap' }}>
               O：
             </span>
             <input
@@ -431,12 +431,12 @@ const OKRPanel: React.FC = () => {
               style={{
                 background: 'transparent',
                 border: 'none',
-                borderBottom: '1px solid var(--accent-gold)',
+                borderBottom: '1px solid var(--accent-sky)',
                 color: 'var(--text-primary)',
-                fontFamily: 'var(--font-mono)',
+                fontFamily: 'var(--font-sans)',
                 outline: 'none',
                 flex: 1,
-                caretColor: 'var(--accent-gold)',
+                caretColor: 'var(--accent-sky)',
               }}
             />
           </div>
@@ -449,14 +449,14 @@ const OKRPanel: React.FC = () => {
               border: '1px dashed var(--border-primary)',
               color: 'var(--text-muted)',
               cursor: 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               padding: 'var(--space-2) var(--space-3)',
               textAlign: 'center',
               transition: 'color var(--duration-instant), border-color var(--duration-instant)',
             }}
             onMouseEnter={(e) => {
-              e.currentTarget.style.color = 'var(--accent-gold)';
-              e.currentTarget.style.borderColor = 'var(--accent-gold)';
+              e.currentTarget.style.color = 'var(--accent-sky)';
+              e.currentTarget.style.borderColor = 'var(--accent-sky)';
             }}
             onMouseLeave={(e) => {
               e.currentTarget.style.color = 'var(--text-muted)';

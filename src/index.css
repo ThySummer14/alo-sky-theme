@@ -1,115 +1,150 @@
 /* ASCII Life OS — Global Styles
- * Visual Direction: The Monastic Terminal (Scriptorium Parchment)
+ * Visual Direction: 晴空蓝 × 雪雾白 (Clear Sky × Snow Mist)
  */
 
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
 
 /* ============================================================
-   1. Design Tokens
+   1. Design Tokens (Bootstrap-style :root pattern)
    ============================================================ */
 
 :root {
-  /* --- Color System: Dark Mode (Default) --- */
-  --bg-primary: #16120e;
-  --bg-secondary: #211a13;
-  --bg-tertiary: #2b2319;
-  --bg-elevated: #362c20;
+  /* === Core Palette === */
+  --color-sky:          #89C2FF;   /* 晴空蓝 — primary accent */
+  --color-snow:         #E6F7FF;   /* 雪雾白 — page background */
+  --color-sky-deep:     #4A90D9;   /* deep sky — hover/active */
+  --color-sky-light:    #B8D9FF;   /* light sky — subtle backgrounds */
+  --color-sky-pale:     #D6EBFF;   /* pale sky — card surfaces */
+  --color-white:        #FFFFFF;
 
-  --text-primary: #eadfc8;
-  --text-secondary: #c8b99d;
-  --text-muted: #a79a83;
+  /* === Neutrals (ink hierarchy) === */
+  --color-ink:          #1E2F40;   /* deepest navy — primary text */
+  --color-ink-soft:     #4A6278;   /* medium slate — secondary text */
+  --color-ink-faint:    #7A92A8;   /* light slate — muted text */
 
-  --accent-gold: #cba74f;
-  --accent-success: #8bbf8f;
-  --accent-danger: #d67770;
+  /* === Borders === */
+  --color-border:       #C8DAEB;   /* resting border */
+  --color-border-hover: #A0BEDB;   /* hover border */
+  --color-divider:      #DCE8F4;   /* subtle divider */
 
-  /* Border hierarchy: hairline at rest, brighter on hover, strong for structural dividers */
-  --border-primary: #382e23;
-  --border-strong: #4a3d2d;
-  --border-hover: #6f604c;
+  /* === Semantic === */
+  --color-success:      #5BA87A;
+  --color-danger:       #D4746B;
+  --color-warning:      #D4A843;
 
-  /* --- Color System: Light Mode --- */
-  --bg-primary-light: #d8d0bf;
-  --bg-secondary-light: #ccc2af;
-  --bg-tertiary-light: #bfb39d;
-  --bg-elevated-light: #b3a78f;
+  /* === Semantic aliases (used by components via var names) === */
+  --bg-primary:         var(--color-snow);
+  --bg-secondary:       var(--color-sky-pale);
+  --bg-tertiary:        var(--color-sky-light);
+  --bg-elevated:        var(--color-white);
 
-  --text-primary-light: #14110d;
-  --text-secondary-light: #3d3327;
-  --text-muted-light: #5f5547;
+  --text-primary:       var(--color-ink);
+  --text-secondary:     var(--color-ink-soft);
+  --text-muted:         var(--color-ink-faint);
 
-  --accent-gold-light: #6f4f13;
-  --accent-success-light: #2a5d3a;
-  --accent-danger-light: #842d2a;
+  --accent-gold:        var(--color-sky);        /* repurposed: sky blue is the accent */
+  --accent-sky:         var(--color-sky);
+  --accent-sky-deep:    var(--color-sky-deep);
+  --accent-success:     var(--color-success);
+  --accent-danger:      var(--color-danger);
 
-  --border-primary-light: #b0a48c;
-  --border-strong-light: #998c72;
-  --border-hover-light: #6b5f49;
+  --border-primary:     var(--color-divider);
+  --border-strong:      var(--color-border);
+  --border-hover:       var(--color-border-hover);
 
-  /* --- Typography --- */
-  --font-mono: 'JetBrains Mono', 'Sarasa Mono SC', 'Maple Mono NF CN', 'Microsoft YaHei UI', Consolas, monospace;
-  --font-reading: 'Sarasa Mono SC', 'Maple Mono NF CN', 'Microsoft YaHei UI', 'JetBrains Mono', monospace;
+  /* === Typography === */
+  --font-sans:    'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui,
+                  'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', sans-serif;
+  --font-mono:    'JetBrains Mono', 'Cascadia Code', 'SF Mono', 'Sarasa Mono SC',
+                  'Maple Mono NF CN', Consolas, monospace;
+  --font-reading: var(--font-sans);  /* alias kept for compat */
 
-  /* --- Motion --- */
-  --ease-settle: cubic-bezier(0.22, 1, 0.36, 1);
+  /* Font scale (rem-based, Bootstrap-inspired) */
+  --font-xs:    0.75rem;    /* 12px */
+  --font-sm:    0.8125rem;  /* 13px */
+  --font-base:  0.875rem;   /* 14px */
+  --font-md:    1rem;       /* 16px */
+  --font-lg:    1.125rem;   /* 18px */
+  --font-xl:    1.375rem;   /* 22px */
+
+  /* === Spacing — 4px base === */
+  --space-1: 0.25rem;   /* 4px */
+  --space-2: 0.5rem;    /* 8px */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1rem;      /* 16px */
+  --space-5: 1.5rem;    /* 24px */
+  --space-6: 2rem;      /* 32px */
+  --space-7: 3rem;      /* 48px */
+  --space-8: 4rem;      /* 64px */
+  --space-9: 6rem;      /* 96px */
+  --space-10: 8rem;     /* 128px */
+
+  /* === Shape === */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 8px;
+
+  /* === Elevation === */
+  --shadow-card:     0 1px 3px rgba(30, 47, 64, 0.06), 0 1px 2px rgba(30, 47, 64, 0.04);
+  --shadow-elevated: 0 4px 12px rgba(30, 47, 64, 0.08), 0 2px 4px rgba(30, 47, 64, 0.05);
+  --shadow-panel:    0 2px 8px rgba(30, 47, 64, 0.07);
+
+  /* === Motion === */
+  --ease-settle:  cubic-bezier(0.22, 1, 0.36, 1);
   --ease-confirm: cubic-bezier(0.4, 0, 0.2, 1);
   --ease-instant: cubic-bezier(0.25, 0.1, 0.25, 1);
-  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
-  --ease-reorder: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-spring:  cubic-bezier(0.34, 1.56, 0.64, 1);
 
   --duration-instant: 150ms;
-  --duration-fast: 200ms;
-  --duration-normal: 300ms;
-  --duration-slow: 400ms;
-  --duration-cursor: 1200ms;
+  --duration-fast:    200ms;
+  --duration-normal:  300ms;
+  --duration-slow:    400ms;
+  --duration-cursor:  1200ms;
 
-  /* --- Space Scale (4px base) --- */
-  --space-1: 4px;
-  --space-2: 8px;
-  --space-3: 12px;
-  --space-4: 16px;
-  --space-5: 24px;
-  --space-6: 32px;
-  --space-7: 48px;
-  --space-8: 64px;
-  --space-9: 96px;
-  --space-10: 128px;
+  /* transition shorthands */
+  --transition-fast:   var(--duration-instant) ease;
+  --transition-normal: var(--duration-normal) ease;
 }
 
-/* Light mode: activated via JS-controlled data attribute */
-html[data-theme="light"] {
-  --bg-primary: var(--bg-primary-light);
-  --bg-secondary: var(--bg-secondary-light);
-  --bg-tertiary: var(--bg-tertiary-light);
-  --bg-elevated: var(--bg-elevated-light);
-  --text-primary: var(--text-primary-light);
-  --text-secondary: var(--text-secondary-light);
-  --text-muted: var(--text-muted-light);
-  --accent-gold: var(--accent-gold-light);
-  --accent-success: var(--accent-success-light);
-  --accent-danger: var(--accent-danger-light);
-  --border-primary: var(--border-primary-light);
-  --border-strong: var(--border-strong-light);
-  --border-hover: var(--border-hover-light);
+/* Dark mode override — keeps old dark parchment feel if user switches */
+html[data-theme="dark"] {
+  --bg-primary:   #16120e;
+  --bg-secondary: #211a13;
+  --bg-tertiary:  #2b2319;
+  --bg-elevated:  #362c20;
+
+  --text-primary:   #eadfc8;
+  --text-secondary: #c8b99d;
+  --text-muted:     #a79a83;
+
+  --accent-gold:    #cba74f;
+  --accent-sky:     #cba74f;
+  --accent-success: #8bbf8f;
+  --accent-danger:  #d67770;
+
+  --border-primary: #382e23;
+  --border-strong:  #4a3d2d;
+  --border-hover:   #6f604c;
+
+  --shadow-card:     0 1px 3px rgba(0,0,0,0.3);
+  --shadow-elevated: 0 4px 12px rgba(0,0,0,0.4);
+  --shadow-panel:    0 2px 8px rgba(0,0,0,0.25);
 }
 
-/* Smooth transition when switching themes */
-html[data-theme],
-html[data-theme] body,
-html[data-theme] * {
-  transition: background-color 300ms var(--ease-confirm),
-              color 300ms var(--ease-confirm),
-              border-color 300ms var(--ease-confirm);
+/* Smooth theme transitions */
+html[data-theme], html[data-theme] body, html[data-theme] * {
+  transition: background-color var(--duration-normal) var(--ease-confirm),
+              color var(--duration-normal) var(--ease-confirm),
+              border-color var(--duration-normal) var(--ease-confirm);
 }
 
-/* Reduced motion */
 @media (prefers-reduced-motion: reduce) {
   :root {
     --duration-instant: 0ms;
-    --duration-fast: 0ms;
-    --duration-normal: 0ms;
-    --duration-slow: 0ms;
-    --duration-cursor: 0ms;
+    --duration-fast:    0ms;
+    --duration-normal:  0ms;
+    --duration-slow:    0ms;
+    --duration-cursor:  0ms;
   }
 }
 
@@ -117,7 +152,7 @@ html[data-theme] * {
    2. Reset & Base
    ============================================================ */
 
-* {
+*, *::before, *::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -129,7 +164,8 @@ html, body, #root {
 }
 
 body {
-  font-family: var(--font-reading);
+  font-family: var(--font-sans);
+  font-size: var(--font-base);
   background-color: var(--bg-primary);
   color: var(--text-primary);
   line-height: 1.6;
@@ -137,81 +173,63 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Ancient mural fragment texture overlay — sits behind all content */
-body::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  background-image: url('app://resources/background.webp');
-  background-size: cover;
-  background-position: center top;
-  opacity: 0.05;
-  pointer-events: none;
-  z-index: -1;
-  mix-blend-mode: normal;
-  filter: brightness(0.5) saturate(0.7);
-}
-
 /* ============================================================
-   3. Typography Utilities
+   3. Typography Scale
    ============================================================ */
 
 .font-display {
   font-family: var(--font-mono);
-  font-size: 24px;
+  font-size: var(--font-xl);
   font-weight: 700;
-  letter-spacing: 0.01em;
+  letter-spacing: 0.02em;
   line-height: 1.25;
 }
 
 .font-h1 {
-  font-family: var(--font-mono);
-  font-size: 19px;
+  font-family: var(--font-sans);
+  font-size: var(--font-lg);
   font-weight: 600;
-  letter-spacing: 0.06em;
+  letter-spacing: 0;
   line-height: 1.35;
-  text-transform: uppercase;
 }
 
 .font-h2 {
-  font-family: var(--font-mono);
-  font-size: 15px;
+  font-family: var(--font-sans);
+  font-size: var(--font-base);
   font-weight: 600;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   line-height: 1.4;
-  text-transform: uppercase;
 }
 
 .font-h3 {
-  font-family: var(--font-mono);
-  font-size: 13px;
+  font-family: var(--font-sans);
+  font-size: var(--font-sm);
   font-weight: 600;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.02em;
   line-height: 1.45;
   text-transform: uppercase;
+  color: var(--text-muted);
 }
 
 .font-body {
-  font-family: var(--font-reading);
-  font-size: 14px;
+  font-family: var(--font-sans);
+  font-size: var(--font-base);
   font-weight: 400;
-  letter-spacing: 0;
   line-height: 1.65;
 }
 
 .font-caption {
-  font-family: var(--font-reading);
-  font-size: 12px;
+  font-family: var(--font-sans);
+  font-size: var(--font-xs);
   font-weight: 400;
-  letter-spacing: 0;
   line-height: 1.55;
+  color: var(--text-muted);
 }
 
 .font-mono-data {
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--font-xs);
   font-weight: 400;
-  letter-spacing: 0;
   line-height: 1.45;
 }
 
@@ -220,8 +238,8 @@ body::before {
    ============================================================ */
 
 ::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
+  width: 6px;
+  height: 6px;
 }
 
 ::-webkit-scrollbar-track {
@@ -229,13 +247,12 @@ body::before {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--border-strong);
-  border-radius: 0;
-  border: 2px solid var(--bg-primary);
+  background: var(--color-border);
+  border-radius: var(--radius-lg);
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--border-hover);
+  background: var(--color-border-hover);
 }
 
 /* ============================================================
@@ -243,40 +260,56 @@ body::before {
    ============================================================ */
 
 ::selection {
-  background-color: var(--accent-gold);
-  color: var(--bg-primary);
+  background-color: var(--color-sky-light);
+  color: var(--color-ink);
 }
 
-/* Block caret for inputs (fallback) */
 input, textarea {
-  caret-color: var(--accent-gold);
+  caret-color: var(--accent-sky);
 }
 
 /* ============================================================
-   6. Pre / Code
+   6. Base Elements
    ============================================================ */
 
 pre, code {
   font-family: var(--font-mono);
 }
 
+input, textarea, select {
+  font-family: var(--font-sans);
+  font-size: var(--font-base);
+  color: var(--text-primary);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  outline: none;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: var(--accent-sky);
+  box-shadow: 0 0 0 3px rgba(137, 194, 255, 0.2);
+}
+
 /* ============================================================
    7. Utility Classes
    ============================================================ */
 
-.text-center { text-align: center; }
-.text-right { text-align: right; }
-.text-muted { color: var(--text-muted); }
+.text-center    { text-align: center; }
+.text-right     { text-align: right; }
+.text-muted     { color: var(--text-muted); }
 .text-secondary { color: var(--text-secondary); }
-.text-gold { color: var(--accent-gold); }
-.text-success { color: var(--accent-success); }
-.text-danger { color: var(--accent-danger); }
+.text-gold      { color: var(--accent-sky); }   /* alias kept */
+.text-sky       { color: var(--accent-sky); }
+.text-success   { color: var(--accent-success); }
+.text-danger    { color: var(--accent-danger); }
 
-.flex { display: flex; }
-.flex-col { display: flex; flex-direction: column; }
-.items-center { align-items: center; }
+.flex           { display: flex; }
+.flex-col       { display: flex; flex-direction: column; }
+.items-center   { align-items: center; }
 .justify-center { justify-content: center; }
-.justify-between { justify-content: space-between; }
+.justify-between{ justify-content: space-between; }
 .gap-1 { gap: var(--space-1); }
 .gap-2 { gap: var(--space-2); }
 .gap-3 { gap: var(--space-3); }
@@ -286,40 +319,102 @@ pre, code {
 .h-full { height: 100%; }
 
 /* ============================================================
-   8. Global Interaction Patterns
+   8. Interaction Patterns
    ============================================================ */
 
-/* Inversion hover for interactive elements */
 .invert-hover {
-  transition: background-color var(--duration-instant) var(--ease-instant),
-              color var(--duration-instant) var(--ease-instant),
-              border-color var(--duration-instant) var(--ease-instant);
+  transition: background-color var(--transition-fast),
+              color var(--transition-fast),
+              border-color var(--transition-fast);
 }
 
 .invert-hover:hover {
-  background-color: var(--bg-secondary);
-  color: var(--text-primary);
-  border-color: var(--border-hover);
+  background-color: var(--color-sky-pale);
+  color: var(--color-ink);
+  border-color: var(--color-border-hover);
 }
 
-/* Button inversion (full invert) */
 .btn-invert {
-  transition: background-color var(--duration-fast) var(--ease-instant),
-              color var(--duration-fast) var(--ease-instant);
+  transition: background-color var(--transition-fast),
+              color var(--transition-fast);
 }
 
 .btn-invert:hover {
-  background-color: var(--bg-elevated);
-  color: var(--accent-gold);
+  background-color: var(--color-sky-pale);
+  color: var(--accent-sky-deep);
 }
 
 .btn-invert:active {
-  background-color: var(--accent-gold);
-  color: var(--bg-primary);
+  background-color: var(--accent-sky);
+  color: var(--color-white);
 }
 
 /* ============================================================
-   9. Action Desk Layout
+   9. ASCII Box Component
+   ============================================================ */
+
+.ascii-box {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  margin-bottom: var(--space-4);
+  overflow: hidden;
+  transition: box-shadow var(--transition-fast);
+}
+
+.ascii-box:hover {
+  box-shadow: var(--shadow-panel);
+}
+
+.ascii-box-title {
+  font-family: var(--font-sans);
+  font-size: var(--font-sm);
+  font-weight: 600;
+  color: var(--text-secondary);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--border-primary);
+  background-color: var(--bg-secondary);
+}
+
+.ascii-box-content {
+  padding: var(--space-4);
+}
+
+/* ============================================================
+   10. Task Card Component
+   ============================================================ */
+
+.task-card {
+  padding: var(--space-2) var(--space-3);
+  margin-bottom: var(--space-2);
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-sm);
+  cursor: grab;
+  transition: background-color var(--transition-fast),
+              border-color var(--transition-fast),
+              box-shadow var(--transition-fast);
+}
+
+.task-card:hover {
+  background-color: var(--color-sky-pale);
+  border-color: var(--color-border);
+  box-shadow: var(--shadow-card);
+}
+
+.task-card:active {
+  cursor: grabbing;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* ============================================================
+   11. Action Desk Layout
    ============================================================ */
 
 .action-desk {
@@ -327,28 +422,21 @@ pre, code {
   flex-direction: column;
 }
 
-/* Ensure task board is visible above the fold on desktop */
 .action-desk > .task-board-scroll {
   flex-shrink: 0;
 }
 
-/* View switch animation for ReviewArchive */
+/* View switch animation */
 .review-view-enter {
   animation: viewFadeIn var(--duration-slow) var(--ease-settle) both;
 }
 
 @keyframes viewFadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(6px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
 }
 
-/* Compact side panel: reduced padding and constrained heights */
+/* Compact side panel */
 .compact-side {
   padding: 0;
 }
@@ -358,7 +446,7 @@ pre, code {
 }
 
 .compact-side .ascii-box-content {
-  padding: var(--space-2);
+  padding: var(--space-3);
 }
 
 .compact-module ol,
@@ -375,22 +463,16 @@ pre, code {
 }
 
 /* ============================================================
-   10. Responsive
+   12. Responsive
    ============================================================ */
 
 @media (min-width: 1920px) {
-  .task-column {
-    min-width: 160px;
-  }
-  .dashboard-layout {
-    padding: 0 var(--space-6) !important;
-  }
+  .task-column { min-width: 160px; }
+  .dashboard-layout { padding: 0 var(--space-6) !important; }
 }
 
 @media (min-width: 2560px) {
-  .task-column {
-    min-width: 180px;
-  }
+  .task-column { min-width: 180px; }
   .dashboard-layout {
     padding: 0 var(--space-8) !important;
     gap: var(--space-10) !important;
@@ -398,18 +480,10 @@ pre, code {
 }
 
 @media (max-width: 1279px) {
-  .dashboard-layout {
-    gap: var(--space-7) !important;
-  }
-  .dashboard-layout > .main-area {
-    flex: 1 1 55% !important;
-  }
-  .dashboard-layout > .side-panel {
-    flex: 1 1 45% !important;
-  }
-  .reflection-card-grid {
-    grid-template-columns: repeat(2, 1fr) !important;
-  }
+  .dashboard-layout { gap: var(--space-7) !important; }
+  .dashboard-layout > .main-area  { flex: 1 1 55% !important; }
+  .dashboard-layout > .side-panel { flex: 1 1 45% !important; }
+  .reflection-card-grid { grid-template-columns: repeat(2, 1fr) !important; }
 }
 
 @media (max-width: 767px) {
@@ -421,23 +495,13 @@ pre, code {
   .dashboard-layout > .side-panel {
     flex: 1 1 100% !important;
   }
-  .task-board-scroll {
-    overflow-x: auto;
-  }
+  .task-board-scroll { overflow-x: auto; }
   .task-column {
     min-width: 280px !important;
     flex: 0 0 280px !important;
   }
-  .reflection-card-grid {
-    grid-template-columns: 1fr !important;
-  }
-  .font-display {
-    font-size: 22px;
-  }
-  .font-body {
-    font-size: 12px;
-  }
-  main {
-    padding: var(--space-4) !important;
-  }
+  .reflection-card-grid { grid-template-columns: 1fr !important; }
+  .font-display { font-size: 1.25rem; }
+  .font-body    { font-size: var(--font-sm); }
+  main { padding: var(--space-4) !important; }
 }

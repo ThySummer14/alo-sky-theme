@@ -75,7 +75,7 @@ const DroppableZone: React.FC<DroppableZoneProps> = ({ id, children, className, 
       style={{
         ...style,
         transition: 'box-shadow var(--duration-instant), border-color var(--duration-instant)',
-        boxShadow: isActive ? 'inset 0 0 0 2px var(--accent-gold)' : 'none',
+        boxShadow: isActive ? 'inset 0 0 0 2px var(--accent-sky)' : 'none',
         borderRadius: isActive ? 'var(--space-1)' : undefined,
       }}
     >
@@ -443,9 +443,9 @@ const ActionDesk: React.FC = () => {
             style={{
               padding: 'var(--space-2) var(--space-3)',
               backgroundColor: 'var(--bg-secondary)',
-              border: '1px solid var(--accent-gold)',
+              border: '1px solid var(--accent-sky)',
               color: 'var(--text-primary)',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               boxShadow: '0 4px 12px rgba(0,0,0,0.3)',
               cursor: 'grabbing',
               whiteSpace: 'nowrap',

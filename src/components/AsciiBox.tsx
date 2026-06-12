@@ -11,35 +11,13 @@ const AsciiBox: React.FC<AsciiBoxProps> = ({ title, children, className = '', st
   return (
     <div className={`ascii-box ${className}`} style={style}>
       {title && (
-        <div className="ascii-box-title font-h2">
+        <div className="ascii-box-title font-h3">
           {title}
         </div>
       )}
       <div className="ascii-box-content">
         {children}
       </div>
-      <style>{`
-        .ascii-box {
-          border: 1px solid var(--border-primary);
-          background-color: var(--bg-secondary);
-          padding: 0;
-          margin-bottom: var(--space-4);
-          transition: border-color var(--duration-fast) var(--ease-instant);
-        }
-        .ascii-box:hover {
-          border-color: var(--border-hover);
-        }
-        .ascii-box-title {
-          color: var(--text-primary);
-          padding: var(--space-3) var(--space-3) var(--space-2);
-          border-bottom: 1px solid var(--border-strong);
-          white-space: pre;
-          letter-spacing: 0.08em;
-        }
-        .ascii-box-content {
-          padding: var(--space-3);
-        }
-      `}</style>
     </div>
   );
 };

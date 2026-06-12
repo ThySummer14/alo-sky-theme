@@ -93,12 +93,12 @@ const ReflectionForm: React.FC<ReflectionFormProps> = ({
     border: 'none',
     borderBottom: '1px solid var(--border-primary)',
     color: 'var(--text-primary)',
-    fontFamily: 'var(--font-mono)',
+    fontFamily: 'var(--font-sans)',
     padding: 'var(--space-1) 0',
     fontSize: '13px',
     marginBottom: 'var(--space-3)',
     outline: 'none',
-    caretColor: 'var(--accent-gold)',
+    caretColor: 'var(--accent-sky)',
     transition: `border-color var(--duration-instant) var(--ease-instant)`,
   };
 
@@ -127,14 +127,14 @@ const ReflectionForm: React.FC<ReflectionFormProps> = ({
           style={{
             marginBottom: 'var(--space-3)',
             padding: 'var(--space-2)',
-            backgroundColor: 'var(--bg-tertiary)',
+            backgroundColor: 'var(--bg-secondary)',
             border: '1px solid var(--border-primary)',
           }}
         >
           <span className="font-caption" style={{ color: 'var(--text-muted)' }}>
             今日情绪: {' '}
           </span>
-          <span className="font-body" style={{ color: 'var(--accent-gold)' }}>
+          <span className="font-body" style={{ color: 'var(--accent-sky)' }}>
             {todayMood.mood}/10
           </span>
           <span className="font-caption" style={{ color: 'var(--text-muted)', marginLeft: 'var(--space-2)' }}>
@@ -177,7 +177,7 @@ const ReflectionForm: React.FC<ReflectionFormProps> = ({
               className="font-body"
               style={inputStyle}
               onFocus={(e) => {
-                e.currentTarget.style.borderBottomColor = 'var(--accent-gold)';
+                e.currentTarget.style.borderBottomColor = 'var(--accent-sky)';
               }}
               onBlur={(e) => {
                 e.currentTarget.style.borderBottomColor = 'var(--border-primary)';
@@ -238,7 +238,7 @@ const ReflectionForm: React.FC<ReflectionFormProps> = ({
                   border: '1px solid var(--border-primary)',
                   color: answers[q.id] === true ? 'var(--bg-primary)' : 'var(--text-secondary)',
                   cursor: 'pointer',
-                  fontFamily: 'var(--font-mono)',
+                  fontFamily: 'var(--font-sans)',
                   padding: 'var(--space-1) var(--space-3)',
                   transition: `background-color var(--duration-instant) var(--ease-instant), color var(--duration-instant) var(--ease-instant)`,
                 }}
@@ -256,7 +256,7 @@ const ReflectionForm: React.FC<ReflectionFormProps> = ({
                   border: '1px solid var(--border-primary)',
                   color: answers[q.id] === false ? 'var(--bg-primary)' : 'var(--text-secondary)',
                   cursor: 'pointer',
-                  fontFamily: 'var(--font-mono)',
+                  fontFamily: 'var(--font-sans)',
                   padding: 'var(--space-1) var(--space-3)',
                   transition: `background-color var(--duration-instant) var(--ease-instant), color var(--duration-instant) var(--ease-instant)`,
                 }}
@@ -303,7 +303,7 @@ const ReflectionForm: React.FC<ReflectionFormProps> = ({
           border: 'none',
           color: 'var(--text-secondary)',
           cursor: 'pointer',
-          fontFamily: 'var(--font-mono)',
+          fontFamily: 'var(--font-sans)',
           padding: 'var(--space-1) var(--space-2)',
           marginTop: 'var(--space-2)',
           textTransform: 'uppercase',

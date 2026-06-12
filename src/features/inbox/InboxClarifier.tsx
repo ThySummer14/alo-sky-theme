@@ -88,19 +88,19 @@ const InboxClarifier: React.FC<InboxClarifierProps> = ({ item, isOpen, onClose }
       <div
         style={{
           backgroundColor: 'var(--bg-primary)',
-          border: '1px solid var(--accent-gold)',
+          border: '1px solid var(--accent-sky)',
           padding: 'var(--space-6)',
           minWidth: '380px',
           maxWidth: '90vw',
           maxHeight: '80vh',
           overflow: 'auto',
-          fontFamily: 'var(--font-mono)',
+          fontFamily: 'var(--font-sans)',
         }}
       >
         <div
           className="font-h2"
           style={{
-            color: 'var(--accent-gold)',
+            color: 'var(--accent-sky)',
             marginBottom: 'var(--space-4)',
             textAlign: 'center',
             borderBottom: '1px solid var(--border-primary)',
@@ -117,7 +117,7 @@ const InboxClarifier: React.FC<InboxClarifierProps> = ({ item, isOpen, onClose }
             marginBottom: 'var(--space-4)',
             padding: 'var(--space-2)',
             backgroundColor: 'var(--bg-secondary)',
-            borderLeft: '2px solid var(--accent-gold)',
+            borderLeft: '2px solid var(--accent-sky)',
             wordBreak: 'break-word',
           }}
         >
@@ -164,7 +164,7 @@ const InboxClarifier: React.FC<InboxClarifierProps> = ({ item, isOpen, onClose }
                 background: 'var(--bg-secondary)',
                 border: '1px solid var(--border-primary)',
                 color: 'var(--text-primary)',
-                fontFamily: 'var(--font-mono)',
+                fontFamily: 'var(--font-sans)',
                 padding: 'var(--space-2)',
                 outline: 'none',
                 cursor: 'pointer',
@@ -186,7 +186,7 @@ const InboxClarifier: React.FC<InboxClarifierProps> = ({ item, isOpen, onClose }
                   border: '1px solid var(--border-primary)',
                   color: 'var(--text-secondary)',
                   cursor: 'pointer',
-                  fontFamily: 'var(--font-mono)',
+                  fontFamily: 'var(--font-sans)',
                   padding: 'var(--space-1) var(--space-3)',
                 }}
               >
@@ -197,11 +197,11 @@ const InboxClarifier: React.FC<InboxClarifierProps> = ({ item, isOpen, onClose }
                 disabled={!selectedObjId}
                 className="font-caption"
                 style={{
-                  background: 'var(--bg-tertiary)',
-                  border: '1px solid var(--accent-gold)',
-                  color: 'var(--accent-gold)',
+                  background: 'var(--bg-secondary)',
+                  border: '1px solid var(--accent-sky)',
+                  color: 'var(--accent-sky)',
                   cursor: selectedObjId ? 'pointer' : 'default',
-                  fontFamily: 'var(--font-mono)',
+                  fontFamily: 'var(--font-sans)',
                   padding: 'var(--space-1) var(--space-3)',
                   opacity: selectedObjId ? 1 : 0.5,
                 }}
@@ -226,7 +226,7 @@ const InboxClarifier: React.FC<InboxClarifierProps> = ({ item, isOpen, onClose }
                   border: '1px solid var(--border-primary)',
                   color: 'var(--text-secondary)',
                   cursor: 'pointer',
-                  fontFamily: 'var(--font-mono)',
+                  fontFamily: 'var(--font-sans)',
                   padding: 'var(--space-1) var(--space-3)',
                 }}
               >
@@ -240,7 +240,7 @@ const InboxClarifier: React.FC<InboxClarifierProps> = ({ item, isOpen, onClose }
                   border: 'none',
                   color: 'var(--bg-primary)',
                   cursor: 'pointer',
-                  fontFamily: 'var(--font-mono)',
+                  fontFamily: 'var(--font-sans)',
                   padding: 'var(--space-1) var(--space-3)',
                 }}
               >
@@ -263,7 +263,7 @@ interface ClarifyButtonProps {
 
 const ClarifyButton: React.FC<ClarifyButtonProps> = ({ label, description, onClick, danger }) => {
   const color = danger ? 'var(--accent-danger)' : 'var(--text-primary)';
-  const hoverColor = danger ? 'var(--text-primary)' : 'var(--accent-gold)';
+  const hoverColor = danger ? 'var(--text-primary)' : 'var(--accent-sky)';
 
   return (
     <button
@@ -277,13 +277,13 @@ const ClarifyButton: React.FC<ClarifyButtonProps> = ({ label, description, onCli
         border: '1px solid var(--border-primary)',
         color: color,
         cursor: 'pointer',
-        fontFamily: 'var(--font-mono)',
+        fontFamily: 'var(--font-sans)',
         padding: 'var(--space-2) var(--space-3)',
         textAlign: 'left',
         transition: 'border-color var(--duration-instant), color var(--duration-instant)',
       }}
       onMouseEnter={(e) => {
-        e.currentTarget.style.borderColor = danger ? 'var(--accent-danger)' : 'var(--accent-gold)';
+        e.currentTarget.style.borderColor = danger ? 'var(--accent-danger)' : 'var(--accent-sky)';
         e.currentTarget.style.color = hoverColor;
       }}
       onMouseLeave={(e) => {

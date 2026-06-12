@@ -109,7 +109,7 @@ const TemplateEditor: React.FC<TemplateEditorProps> = ({ isOpen, onClose }) => {
         <div
           className="font-h2"
           style={{
-            color: 'var(--accent-gold)',
+            color: 'var(--accent-sky)',
             marginBottom: 'var(--space-4)',
             borderBottom: '1px solid var(--border-primary)',
             paddingBottom: 'var(--space-2)',
@@ -132,7 +132,7 @@ const TemplateEditor: React.FC<TemplateEditorProps> = ({ isOpen, onClose }) => {
                 alignItems: 'center',
                 padding: 'var(--space-2)',
                 borderBottom: '1px solid var(--border-primary)',
-                backgroundColor: editingTemplateId === t.id ? 'var(--bg-tertiary)' : 'transparent',
+                backgroundColor: editingTemplateId === t.id ? 'var(--bg-secondary)' : 'transparent',
               }}
             >
               <div style={{ display: 'flex', alignItems: 'center', gap: 'var(--space-2)' }}>
@@ -143,8 +143,8 @@ const TemplateEditor: React.FC<TemplateEditorProps> = ({ isOpen, onClose }) => {
                   <span
                     className="font-caption"
                     style={{
-                      color: 'var(--accent-gold)',
-                      border: '1px solid var(--accent-gold)',
+                      color: 'var(--accent-sky)',
+                      border: '1px solid var(--accent-sky)',
                       padding: '1px var(--space-1)',
                     }}
                   >
@@ -162,7 +162,7 @@ const TemplateEditor: React.FC<TemplateEditorProps> = ({ isOpen, onClose }) => {
                       border: 'none',
                       color: 'var(--text-secondary)',
                       cursor: 'pointer',
-                      fontFamily: 'var(--font-mono)',
+                      fontFamily: 'var(--font-sans)',
                     }}
                   >
                     [设为默认]
@@ -174,9 +174,9 @@ const TemplateEditor: React.FC<TemplateEditorProps> = ({ isOpen, onClose }) => {
                   style={{
                     background: 'none',
                     border: 'none',
-                    color: 'var(--accent-gold)',
+                    color: 'var(--accent-sky)',
                     cursor: 'pointer',
-                    fontFamily: 'var(--font-mono)',
+                    fontFamily: 'var(--font-sans)',
                   }}
                 >
                   [编辑]
@@ -190,7 +190,7 @@ const TemplateEditor: React.FC<TemplateEditorProps> = ({ isOpen, onClose }) => {
                       border: 'none',
                       color: 'var(--accent-danger)',
                       cursor: 'pointer',
-                      fontFamily: 'var(--font-mono)',
+                      fontFamily: 'var(--font-sans)',
                     }}
                   >
                     [删除]
@@ -212,12 +212,12 @@ const TemplateEditor: React.FC<TemplateEditorProps> = ({ isOpen, onClose }) => {
               flex: 1,
               background: 'transparent',
               border: 'none',
-              borderBottom: '1px solid var(--accent-gold)',
+              borderBottom: '1px solid var(--accent-sky)',
               color: 'var(--text-primary)',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               padding: 'var(--space-1) 0',
               outline: 'none',
-              caretColor: 'var(--accent-gold)',
+              caretColor: 'var(--accent-sky)',
             }}
             onKeyDown={(e) => {
               if (e.key === 'Enter') handleCreateTemplate();
@@ -227,11 +227,11 @@ const TemplateEditor: React.FC<TemplateEditorProps> = ({ isOpen, onClose }) => {
             onClick={handleCreateTemplate}
             className="font-body"
             style={{
-              background: 'var(--accent-gold)',
-              border: '1px solid var(--accent-gold)',
+              background: 'var(--accent-sky)',
+              border: '1px solid var(--accent-sky)',
               color: 'var(--bg-primary)',
               cursor: 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               padding: 'var(--space-1) var(--space-3)',
             }}
           >
@@ -276,7 +276,7 @@ const TemplateEditor: React.FC<TemplateEditorProps> = ({ isOpen, onClose }) => {
                     border: 'none',
                     color: 'var(--accent-danger)',
                     cursor: 'pointer',
-                    fontFamily: 'var(--font-mono)',
+                    fontFamily: 'var(--font-sans)',
                   }}
                 >
                   [x]
@@ -296,10 +296,10 @@ const TemplateEditor: React.FC<TemplateEditorProps> = ({ isOpen, onClose }) => {
                   border: 'none',
                   borderBottom: '1px solid var(--border-primary)',
                   color: 'var(--text-primary)',
-                  fontFamily: 'var(--font-mono)',
+                  fontFamily: 'var(--font-sans)',
                   padding: 'var(--space-1) 0',
                   outline: 'none',
-                  caretColor: 'var(--accent-gold)',
+                  caretColor: 'var(--accent-sky)',
                 }}
               />
 
@@ -310,11 +310,11 @@ const TemplateEditor: React.FC<TemplateEditorProps> = ({ isOpen, onClose }) => {
                     onClick={() => setNewQuestion((p) => ({ ...p, type: t }))}
                     className="font-caption"
                     style={{
-                      background: newQuestion.type === t ? 'var(--accent-gold)' : 'transparent',
+                      background: newQuestion.type === t ? 'var(--accent-sky)' : 'transparent',
                       border: '1px solid var(--border-primary)',
                       color: newQuestion.type === t ? 'var(--bg-primary)' : 'var(--text-secondary)',
                       cursor: 'pointer',
-                      fontFamily: 'var(--font-mono)',
+                      fontFamily: 'var(--font-sans)',
                       padding: '2px var(--space-2)',
                     }}
                   >
@@ -329,7 +329,7 @@ const TemplateEditor: React.FC<TemplateEditorProps> = ({ isOpen, onClose }) => {
                     border: '1px solid var(--border-primary)',
                     color: newQuestion.required ? 'var(--bg-primary)' : 'var(--text-secondary)',
                     cursor: 'pointer',
-                    fontFamily: 'var(--font-mono)',
+                    fontFamily: 'var(--font-sans)',
                     padding: '2px var(--space-2)',
                   }}
                 >
@@ -352,7 +352,7 @@ const TemplateEditor: React.FC<TemplateEditorProps> = ({ isOpen, onClose }) => {
                           background: 'transparent',
                           border: '1px solid var(--border-primary)',
                           color: 'var(--text-primary)',
-                          fontFamily: 'var(--font-mono)',
+                          fontFamily: 'var(--font-sans)',
                           padding: 'var(--space-1)',
                         }}
                       />
@@ -367,7 +367,7 @@ const TemplateEditor: React.FC<TemplateEditorProps> = ({ isOpen, onClose }) => {
                           background: 'transparent',
                           border: '1px solid var(--border-primary)',
                           color: 'var(--text-primary)',
-                          fontFamily: 'var(--font-mono)',
+                          fontFamily: 'var(--font-sans)',
                           padding: 'var(--space-1)',
                         }}
                       />
@@ -392,7 +392,7 @@ const TemplateEditor: React.FC<TemplateEditorProps> = ({ isOpen, onClose }) => {
                     border: 'none',
                     borderBottom: '1px solid var(--border-primary)',
                     color: 'var(--text-primary)',
-                    fontFamily: 'var(--font-mono)',
+                    fontFamily: 'var(--font-sans)',
                     padding: 'var(--space-1) 0',
                     outline: 'none',
                   }}
@@ -408,7 +408,7 @@ const TemplateEditor: React.FC<TemplateEditorProps> = ({ isOpen, onClose }) => {
                     background: 'var(--bg-primary)',
                     border: '1px solid var(--border-primary)',
                     color: 'var(--text-primary)',
-                    fontFamily: 'var(--font-mono)',
+                    fontFamily: 'var(--font-sans)',
                     padding: 'var(--space-1)',
                   }}
                 >
@@ -425,11 +425,11 @@ const TemplateEditor: React.FC<TemplateEditorProps> = ({ isOpen, onClose }) => {
                 onClick={handleAddQuestion}
                 className="font-body"
                 style={{
-                  background: 'var(--accent-gold)',
-                  border: '1px solid var(--accent-gold)',
+                  background: 'var(--accent-sky)',
+                  border: '1px solid var(--accent-sky)',
                   color: 'var(--bg-primary)',
                   cursor: 'pointer',
-                  fontFamily: 'var(--font-mono)',
+                  fontFamily: 'var(--font-sans)',
                   padding: 'var(--space-1) var(--space-3)',
                 }}
               >
@@ -448,7 +448,7 @@ const TemplateEditor: React.FC<TemplateEditorProps> = ({ isOpen, onClose }) => {
               border: '1px solid var(--border-primary)',
               color: 'var(--text-secondary)',
               cursor: 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               padding: 'var(--space-1) var(--space-3)',
             }}
           >

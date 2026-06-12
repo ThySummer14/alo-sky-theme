@@ -47,11 +47,11 @@ const InspirationVaultPanel: React.FC = () => {
               onClick={() => setFilterTag(null)}
               className="font-caption"
               style={{
-                background: filterTag === null ? 'var(--accent-gold)' : 'transparent',
+                background: filterTag === null ? 'var(--accent-sky)' : 'transparent',
                 border: '1px solid var(--border-primary)',
                 color: filterTag === null ? 'var(--bg-primary)' : 'var(--text-secondary)',
                 cursor: 'pointer',
-                fontFamily: 'var(--font-mono)',
+                fontFamily: 'var(--font-sans)',
                 padding: '2px var(--space-2)',
               }}
             >
@@ -63,11 +63,11 @@ const InspirationVaultPanel: React.FC = () => {
                 onClick={() => setFilterTag(tag === filterTag ? null : tag)}
                 className="font-caption"
                 style={{
-                  background: filterTag === tag ? 'var(--accent-gold)' : 'transparent',
+                  background: filterTag === tag ? 'var(--accent-sky)' : 'transparent',
                   border: '1px solid var(--border-primary)',
                   color: filterTag === tag ? 'var(--bg-primary)' : 'var(--text-secondary)',
                   cursor: 'pointer',
-                  fontFamily: 'var(--font-mono)',
+                  fontFamily: 'var(--font-sans)',
                   padding: '2px var(--space-2)',
                 }}
               >
@@ -125,7 +125,7 @@ const InspirationVaultPanel: React.FC = () => {
                           key={tag}
                           className="font-caption"
                           style={{
-                            backgroundColor: 'var(--bg-tertiary)',
+                            backgroundColor: 'var(--bg-secondary)',
                             color: 'var(--text-secondary)',
                             padding: '1px var(--space-1)',
                             border: '1px solid var(--border-primary)',
@@ -145,9 +145,9 @@ const InspirationVaultPanel: React.FC = () => {
                         style={{
                           background: 'none',
                           border: 'none',
-                          color: 'var(--accent-gold)',
+                          color: 'var(--accent-sky)',
                           cursor: 'pointer',
-                          fontFamily: 'var(--font-mono)',
+                          fontFamily: 'var(--font-sans)',
                           padding: '0',
                         }}
                       >
@@ -166,7 +166,7 @@ const InspirationVaultPanel: React.FC = () => {
                         border: 'none',
                         color: 'var(--accent-danger)',
                         cursor: 'pointer',
-                        fontFamily: 'var(--font-mono)',
+                        fontFamily: 'var(--font-sans)',
                         padding: '0',
                       }}
                     >
@@ -189,13 +189,13 @@ const InspirationVaultPanel: React.FC = () => {
               border: '1px solid var(--border-primary)',
               color: 'var(--text-secondary)',
               cursor: 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               padding: 'var(--space-1) var(--space-3)',
               transition: 'all var(--duration-instant)',
             }}
             onMouseEnter={(e) => {
-              e.currentTarget.style.borderColor = 'var(--accent-gold)';
-              e.currentTarget.style.color = 'var(--accent-gold)';
+              e.currentTarget.style.borderColor = 'var(--accent-sky)';
+              e.currentTarget.style.color = 'var(--accent-sky)';
             }}
             onMouseLeave={(e) => {
               e.currentTarget.style.borderColor = 'var(--border-primary)';

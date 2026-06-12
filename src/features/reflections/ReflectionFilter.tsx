@@ -64,11 +64,11 @@ const FilterButton: React.FC<{
       onClick={onClick}
       className="font-caption"
       style={{
-        background: active ? 'var(--text-primary)' : 'var(--bg-tertiary)',
+        background: active ? 'var(--text-primary)' : 'var(--bg-secondary)',
         color: active ? 'var(--bg-primary)' : 'var(--text-secondary)',
         border: `1px solid ${active ? 'var(--text-primary)' : 'var(--border-primary)'}`,
         cursor: 'pointer',
-        fontFamily: 'var(--font-mono)',
+        fontFamily: 'var(--font-sans)',
         padding: 'var(--space-1) var(--space-2)',
         transition: `background-color var(--duration-instant) var(--ease-instant), color var(--duration-instant) var(--ease-instant), border-color var(--duration-instant) var(--ease-instant)`,
       }}
@@ -81,7 +81,7 @@ const FilterButton: React.FC<{
       }}
       onMouseLeave={(e) => {
         if (!active) {
-          e.currentTarget.style.backgroundColor = 'var(--bg-tertiary)';
+          e.currentTarget.style.backgroundColor = 'var(--bg-secondary)';
           e.currentTarget.style.color = 'var(--text-secondary)';
           e.currentTarget.style.borderColor = 'var(--border-primary)';
         }

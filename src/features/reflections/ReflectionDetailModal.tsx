@@ -51,7 +51,7 @@ const ReflectionDetailModal: React.FC<ReflectionDetailModalProps> = ({
         }}
       >
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 'var(--space-4)' }}>
-          <h3 className="font-h2" style={{ margin: 0, color: 'var(--accent-gold)' }}>
+          <h3 className="font-h2" style={{ margin: 0, color: 'var(--accent-sky)' }}>
             {isEditing ? '编辑反思' : `反思详情 - ${reflection.date}`}
           </h3>
           <button
@@ -62,7 +62,7 @@ const ReflectionDetailModal: React.FC<ReflectionDetailModalProps> = ({
               border: 'none',
               color: 'var(--text-muted)',
               cursor: 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               transition: `color var(--duration-instant) var(--ease-instant)`,
             }}
             onMouseEnter={(e) => { e.currentTarget.style.color = 'var(--text-primary)'; }}
@@ -117,7 +117,7 @@ const ReflectionDetailModal: React.FC<ReflectionDetailModalProps> = ({
                         key={oid}
                         className="font-body"
                         style={{
-                          color: 'var(--accent-gold)',
+                          color: 'var(--accent-sky)',
                           border: '1px solid var(--border-primary)',
                           padding: 'var(--space-1) var(--space-2)',
                           display: 'inline-block',
@@ -139,7 +139,7 @@ const ReflectionDetailModal: React.FC<ReflectionDetailModalProps> = ({
                     key={tag}
                     className="font-caption"
                     style={{
-                      backgroundColor: 'var(--bg-tertiary)',
+                      backgroundColor: 'var(--bg-secondary)',
                       color: 'var(--text-secondary)',
                       padding: 'var(--space-1) var(--space-2)',
                       border: '1px solid var(--border-primary)',
@@ -159,7 +159,7 @@ const ReflectionDetailModal: React.FC<ReflectionDetailModalProps> = ({
                 border: 'none',
                 color: 'var(--text-secondary)',
                 cursor: 'pointer',
-                fontFamily: 'var(--font-mono)',
+                fontFamily: 'var(--font-sans)',
                 padding: 'var(--space-1) var(--space-2)',
                 marginTop: 'var(--space-2)',
                 textTransform: 'uppercase',

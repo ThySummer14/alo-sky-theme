@@ -27,7 +27,7 @@ const TodayProgress: React.FC = () => {
           {completedCount}/{totalCount}
         </span>
         {todayPoints > 0 && (
-          <span className="font-caption" style={{ color: 'var(--accent-gold)', marginLeft: 'var(--space-4)' }}>
+          <span className="font-caption" style={{ color: 'var(--accent-sky)', marginLeft: 'var(--space-4)' }}>
             {aloCopy.status.abilityPoints}: +{todayPoints}pts
           </span>
         )}

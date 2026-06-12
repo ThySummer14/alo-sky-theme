@@ -21,12 +21,9 @@ const AsciiButton: React.FC<AsciiButtonProps> = ({
 }) => {
   const getVariantColor = () => {
     switch (variant) {
-      case 'danger':
-        return 'var(--accent-danger)';
-      case 'secondary':
-        return 'var(--text-secondary)';
-      default:
-        return 'var(--text-secondary)';
+      case 'danger':    return 'var(--accent-danger)';
+      case 'secondary': return 'var(--text-secondary)';
+      default:          return 'var(--text-secondary)';
     }
   };
 
@@ -39,21 +36,21 @@ const AsciiButton: React.FC<AsciiButtonProps> = ({
       onClick={onClick}
       disabled={disabled}
       style={{
-        fontFamily: 'var(--font-mono)',
+        fontFamily: 'var(--font-sans)',
         padding: 'var(--space-1) var(--space-2)',
         border: 'none',
         background: 'none',
         cursor: disabled ? 'not-allowed' : 'pointer',
-        opacity: disabled ? 0.5 : 1,
-        color: color,
-        textTransform: 'uppercase' as const,
-        transition: `background-color var(--duration-instant) var(--ease-instant), color var(--duration-instant) var(--ease-instant)`,
+        opacity: disabled ? 0.45 : 1,
+        color,
+        borderRadius: 'var(--radius-sm)',
+        transition: `background-color var(--transition-fast), color var(--transition-fast)`,
         ...style,
       }}
       onMouseEnter={(e) => {
         if (!disabled) {
-          e.currentTarget.style.backgroundColor = 'var(--bg-elevated)';
-          e.currentTarget.style.color = 'var(--accent-gold)';
+          e.currentTarget.style.backgroundColor = 'var(--color-sky-pale)';
+          e.currentTarget.style.color = 'var(--accent-sky-deep)';
         }
       }}
       onMouseLeave={(e) => {
@@ -64,14 +61,14 @@ const AsciiButton: React.FC<AsciiButtonProps> = ({
       }}
       onMouseDown={(e) => {
         if (!disabled) {
-          e.currentTarget.style.backgroundColor = 'var(--accent-gold)';
-          e.currentTarget.style.color = 'var(--bg-primary)';
+          e.currentTarget.style.backgroundColor = 'var(--accent-sky)';
+          e.currentTarget.style.color = 'var(--color-white)';
         }
       }}
       onMouseUp={(e) => {
         if (!disabled) {
-          e.currentTarget.style.backgroundColor = 'var(--bg-elevated)';
-          e.currentTarget.style.color = 'var(--accent-gold)';
+          e.currentTarget.style.backgroundColor = 'var(--color-sky-pale)';
+          e.currentTarget.style.color = 'var(--accent-sky-deep)';
         }
       }}
     >

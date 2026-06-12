@@ -88,7 +88,7 @@ const ModulePicker: React.FC<ModulePickerProps> = ({ isOpen, onClose }) => {
         >
           <span
             className="font-h2"
-            style={{ color: 'var(--accent-gold)' }}
+            style={{ color: 'var(--accent-sky)' }}
           >
             [ 模块管理 ]
           </span>
@@ -100,7 +100,7 @@ const ModulePicker: React.FC<ModulePickerProps> = ({ isOpen, onClose }) => {
               border: 'none',
               color: 'var(--text-secondary)',
               cursor: 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
             }}
             onMouseEnter={(e) => {
               e.currentTarget.style.color = 'var(--text-primary)';
@@ -156,7 +156,7 @@ const ModulePicker: React.FC<ModulePickerProps> = ({ isOpen, onClose }) => {
                         <span
                           className="font-mono-data"
                           style={{
-                            color: enabled ? 'var(--accent-gold)' : 'var(--text-secondary)',
+                            color: enabled ? 'var(--accent-sky)' : 'var(--text-secondary)',
                             minWidth: '32px',
                             textAlign: 'center',
                             userSelect: 'none',
@@ -215,7 +215,7 @@ const ModulePicker: React.FC<ModulePickerProps> = ({ isOpen, onClose }) => {
                                 : 'var(--accent-success)'
                               : 'var(--text-secondary)',
                             cursor: mod.core ? 'not-allowed' : 'pointer',
-                            fontFamily: 'var(--font-mono)',
+                            fontFamily: 'var(--font-sans)',
                             padding: 'var(--space-1)',
                             transition: `color var(--duration-instant) var(--ease-instant)`,
                             userSelect: 'none',

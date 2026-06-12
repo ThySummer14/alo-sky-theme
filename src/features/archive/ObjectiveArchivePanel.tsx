@@ -24,7 +24,7 @@ const ArchiveItem: React.FC<ArchiveItemProps> = ({ archive, onDelete }) => {
   return (
     <div
       style={{
-        borderLeft: '2px solid var(--accent-gold)',
+        borderLeft: '2px solid var(--accent-sky)',
         paddingLeft: 'var(--space-3)',
         marginBottom: 'var(--space-4)',
       }}
@@ -40,7 +40,7 @@ const ArchiveItem: React.FC<ArchiveItemProps> = ({ archive, onDelete }) => {
         onClick={() => setExpanded(!expanded)}
       >
         <div style={{ display: 'flex', alignItems: 'center', gap: 'var(--space-2)', flex: 1 }}>
-          <span style={{ color: 'var(--accent-gold)', fontFamily: 'var(--font-mono)' }}>
+          <span style={{ color: 'var(--accent-sky)', fontFamily: 'var(--font-sans)' }}>
             {expanded ? '▾' : '▸'}
           </span>
           <span className="font-body" style={{ color: 'var(--text-primary)', fontWeight: 600 }}>
@@ -67,7 +67,7 @@ const ArchiveItem: React.FC<ArchiveItemProps> = ({ archive, onDelete }) => {
             border: 'none',
             color: confirming ? 'var(--accent-danger)' : 'var(--text-secondary)',
             cursor: 'pointer',
-            fontFamily: 'var(--font-mono)',
+            fontFamily: 'var(--font-sans)',
             transition: 'color var(--duration-instant)',
           }}
           onMouseEnter={(e) => {

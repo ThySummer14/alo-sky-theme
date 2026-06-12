@@ -62,7 +62,7 @@ const DraggablePanel: React.FC<DraggablePanelProps> = ({ id, children }) => {
         }
         .drag-handle:hover {
           opacity: 1 !important;
-          color: var(--accent-gold);
+          color: var(--accent-sky);
           border-color: var(--border-primary);
         }
         .drag-handle:active {

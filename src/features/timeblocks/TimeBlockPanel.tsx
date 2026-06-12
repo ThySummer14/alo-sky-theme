@@ -98,7 +98,7 @@ const TimeBlockPanel: React.FC = () => {
                     transition: 'background-color var(--duration-instant)',
                   }}
                   onMouseEnter={(e) => {
-                    e.currentTarget.style.backgroundColor = 'var(--bg-tertiary)';
+                    e.currentTarget.style.backgroundColor = 'var(--bg-secondary)';
                   }}
                   onMouseLeave={(e) => {
                     e.currentTarget.style.backgroundColor = 'transparent';
@@ -140,7 +140,7 @@ const TimeBlockPanel: React.FC = () => {
                       <div
                         className="font-caption"
                         style={{
-                          color: taskStatus === 'completed' ? 'var(--accent-success)' : 'var(--accent-gold)',
+                          color: taskStatus === 'completed' ? 'var(--accent-success)' : 'var(--accent-sky)',
                           marginTop: '2px',
                         }}
                       >
@@ -160,7 +160,7 @@ const TimeBlockPanel: React.FC = () => {
                           border: 'none',
                           color: 'var(--accent-success)',
                           cursor: 'pointer',
-                          fontFamily: 'var(--font-mono)',
+                          fontFamily: 'var(--font-sans)',
                           padding: '0',
                         }}
                         title="完成任务"
@@ -176,7 +176,7 @@ const TimeBlockPanel: React.FC = () => {
                         border: 'none',
                         color: block.completed ? 'var(--accent-success)' : 'var(--text-secondary)',
                         cursor: 'pointer',
-                        fontFamily: 'var(--font-mono)',
+                        fontFamily: 'var(--font-sans)',
                         padding: '0',
                       }}
                       title={block.completed ? '标记未完成' : '标记完成'}
@@ -191,7 +191,7 @@ const TimeBlockPanel: React.FC = () => {
                         border: 'none',
                         color: 'var(--accent-danger)',
                         cursor: 'pointer',
-                        fontFamily: 'var(--font-mono)',
+                        fontFamily: 'var(--font-sans)',
                         padding: '0 var(--space-1)',
                       }}
                       title="删除"
@@ -215,13 +215,13 @@ const TimeBlockPanel: React.FC = () => {
               border: '1px solid var(--border-primary)',
               color: 'var(--text-secondary)',
               cursor: 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               padding: 'var(--space-1) var(--space-3)',
               transition: 'all var(--duration-instant)',
             }}
             onMouseEnter={(e) => {
-              e.currentTarget.style.borderColor = 'var(--accent-gold)';
-              e.currentTarget.style.color = 'var(--accent-gold)';
+              e.currentTarget.style.borderColor = 'var(--accent-sky)';
+              e.currentTarget.style.color = 'var(--accent-sky)';
             }}
             onMouseLeave={(e) => {
               e.currentTarget.style.borderColor = 'var(--border-primary)';

@@ -91,12 +91,12 @@ const ReflectionGrid: React.FC<ReflectionGridProps> = ({ onViewDetail }) => {
               border: 'none',
               color: page === 0 ? 'var(--text-muted)' : 'var(--text-primary)',
               cursor: page === 0 ? 'not-allowed' : 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               padding: 'var(--space-1) var(--space-2)',
               transition: `color var(--duration-instant) var(--ease-instant)`,
             }}
             onMouseEnter={(e) => {
-              if (page !== 0) e.currentTarget.style.color = 'var(--accent-gold)';
+              if (page !== 0) e.currentTarget.style.color = 'var(--accent-sky)';
             }}
             onMouseLeave={(e) => {
               e.currentTarget.style.color = page === 0 ? 'var(--text-muted)' : 'var(--text-primary)';
@@ -116,12 +116,12 @@ const ReflectionGrid: React.FC<ReflectionGridProps> = ({ onViewDetail }) => {
               border: 'none',
               color: page >= totalPages - 1 ? 'var(--text-muted)' : 'var(--text-primary)',
               cursor: page >= totalPages - 1 ? 'not-allowed' : 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               padding: 'var(--space-1) var(--space-2)',
               transition: `color var(--duration-instant) var(--ease-instant)`,
             }}
             onMouseEnter={(e) => {
-              if (page < totalPages - 1) e.currentTarget.style.color = 'var(--accent-gold)';
+              if (page < totalPages - 1) e.currentTarget.style.color = 'var(--accent-sky)';
             }}
             onMouseLeave={(e) => {
               e.currentTarget.style.color = page >= totalPages - 1 ? 'var(--text-muted)' : 'var(--text-primary)';

@@ -44,7 +44,7 @@ const ReflectionQuickEntry: React.FC = () => {
               border: 'none',
               color: 'var(--text-muted)',
               cursor: 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               textTransform: 'uppercase',
               transition: `color var(--duration-instant) var(--ease-instant)`,
             }}
@@ -65,7 +65,7 @@ const ReflectionQuickEntry: React.FC = () => {
               border: 'none',
               color: 'var(--text-muted)',
               cursor: 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               textTransform: 'uppercase',
               transition: `color var(--duration-instant) var(--ease-instant)`,
             }}
@@ -108,7 +108,7 @@ const ReflectionQuickEntry: React.FC = () => {
                 border: 'none',
                 color: 'var(--text-muted)',
                 cursor: 'pointer',
-                fontFamily: 'var(--font-mono)',
+                fontFamily: 'var(--font-sans)',
                 textTransform: 'uppercase',
                 transition: `color var(--duration-instant) var(--ease-instant)`,
               }}

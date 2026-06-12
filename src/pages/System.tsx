@@ -110,7 +110,7 @@ const System: React.FC = () => {
                 gap: 'var(--space-2)',
               }}
             >
-              <div className="font-h2" style={{ color: 'var(--accent-gold)' }}>
+              <div className="font-h2" style={{ color: 'var(--accent-sky)' }}>
                 {systemCopy.about.appName}
               </div>
               <div className="font-body" style={{ color: 'var(--text-secondary)' }}>

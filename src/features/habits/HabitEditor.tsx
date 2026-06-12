@@ -8,7 +8,7 @@ interface HabitEditorProps {
 }
 
 const COLOR_MAP: Record<HabitColor, string> = {
-  gold: 'var(--accent-gold)',
+  gold: 'var(--accent-sky)',
   green: 'var(--accent-success)',
   blue: '#5a7a9a',
   red: 'var(--accent-danger)',
@@ -77,7 +77,7 @@ const HabitEditor: React.FC<HabitEditorProps> = ({ isOpen, onClose, onSave }) =>
         <div
           className="font-h2"
           style={{
-            color: 'var(--accent-gold)',
+            color: 'var(--accent-sky)',
             marginBottom: 'var(--space-4)',
             borderBottom: '1px solid var(--border-primary)',
             paddingBottom: 'var(--space-2)',
@@ -101,13 +101,13 @@ const HabitEditor: React.FC<HabitEditorProps> = ({ isOpen, onClose, onSave }) =>
             style={{
               background: 'transparent',
               border: 'none',
-              borderBottom: '1px solid var(--accent-gold)',
+              borderBottom: '1px solid var(--accent-sky)',
               color: 'var(--text-primary)',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               padding: 'var(--space-1) 0',
               width: '100%',
               outline: 'none',
-              caretColor: 'var(--accent-gold)',
+              caretColor: 'var(--accent-sky)',
             }}
           />
         </div>
@@ -149,11 +149,11 @@ const HabitEditor: React.FC<HabitEditorProps> = ({ isOpen, onClose, onSave }) =>
                 onClick={() => setFrequency(f)}
                 className="font-caption"
                 style={{
-                  background: frequency === f ? 'var(--accent-gold)' : 'transparent',
+                  background: frequency === f ? 'var(--accent-sky)' : 'transparent',
                   border: '1px solid var(--border-primary)',
                   color: frequency === f ? 'var(--bg-primary)' : 'var(--text-secondary)',
                   cursor: 'pointer',
-                  fontFamily: 'var(--font-mono)',
+                  fontFamily: 'var(--font-sans)',
                   padding: 'var(--space-1) var(--space-2)',
                   transition: 'all var(--duration-instant)',
                 }}
@@ -177,7 +177,7 @@ const HabitEditor: React.FC<HabitEditorProps> = ({ isOpen, onClose, onSave }) =>
             onChange={(e) => setTargetDays(Number(e.target.value))}
             style={{
               width: '100%',
-              accentColor: 'var(--accent-gold)',
+              accentColor: 'var(--accent-sky)',
             }}
           />
         </div>
@@ -192,7 +192,7 @@ const HabitEditor: React.FC<HabitEditorProps> = ({ isOpen, onClose, onSave }) =>
               border: '1px solid var(--border-primary)',
               color: 'var(--text-secondary)',
               cursor: 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               padding: 'var(--space-1) var(--space-3)',
             }}
           >
@@ -202,11 +202,11 @@ const HabitEditor: React.FC<HabitEditorProps> = ({ isOpen, onClose, onSave }) =>
             onClick={handleSubmit}
             className="font-body"
             style={{
-              background: 'var(--accent-gold)',
-              border: '1px solid var(--accent-gold)',
+              background: 'var(--accent-sky)',
+              border: '1px solid var(--accent-sky)',
               color: 'var(--bg-primary)',
               cursor: 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               padding: 'var(--space-1) var(--space-3)',
             }}
           >

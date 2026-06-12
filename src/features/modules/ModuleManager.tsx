@@ -66,7 +66,7 @@ const ModuleManager: React.FC = () => {
                       <span
                         className="font-mono-data"
                         style={{
-                          color: enabled ? 'var(--accent-gold)' : 'var(--text-secondary)',
+                          color: enabled ? 'var(--accent-sky)' : 'var(--text-secondary)',
                           minWidth: '32px',
                           textAlign: 'center',
                           userSelect: 'none',
@@ -125,7 +125,7 @@ const ModuleManager: React.FC = () => {
                               : 'var(--accent-success)'
                             : 'var(--text-secondary)',
                           cursor: mod.core ? 'not-allowed' : 'pointer',
-                          fontFamily: 'var(--font-mono)',
+                          fontFamily: 'var(--font-sans)',
                           padding: 'var(--space-1)',
                           transition: `color var(--duration-instant) var(--ease-instant)`,
                           userSelect: 'none',

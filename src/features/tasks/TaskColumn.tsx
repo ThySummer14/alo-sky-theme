@@ -59,7 +59,7 @@ const TaskColumn: React.FC<TaskColumnProps> = ({ date, column, tasks, title, dat
       className="task-column"
       style={{
         border: isToday
-          ? '1px solid var(--accent-gold)'
+          ? '1px solid var(--accent-sky)'
           : '1px solid var(--border-primary)',
         backgroundColor: 'var(--bg-secondary)',
         minWidth: 'var(--task-column-width, 140px)',
@@ -74,11 +74,11 @@ const TaskColumn: React.FC<TaskColumnProps> = ({ date, column, tasks, title, dat
         style={{
           padding: 'var(--space-2) var(--space-3)',
           borderBottom: '1px solid var(--border-strong)',
-          backgroundColor: isToday ? 'rgba(203, 167, 79, 0.12)' : 'transparent',
+          backgroundColor: isToday ? 'rgba(137, 194, 255, 0.15)' : 'transparent',
           textAlign: 'center',
         }}
       >
-        <div className="font-h3" style={{ color: 'var(--accent-gold)' }}>
+        <div className="font-h3" style={{ color: 'var(--accent-sky)' }}>
           {title}
         </div>
         {dateLabel && (
@@ -95,7 +95,7 @@ const TaskColumn: React.FC<TaskColumnProps> = ({ date, column, tasks, title, dat
           flex: 1,
           padding: 'var(--space-2) var(--space-3)',
           minHeight: '200px',
-          backgroundColor: isOver ? 'var(--bg-tertiary)' : 'transparent',
+          backgroundColor: isOver ? 'var(--bg-secondary)' : 'transparent',
           transition: 'background-color var(--duration-instant)',
         }}
       >
@@ -128,13 +128,13 @@ const TaskColumn: React.FC<TaskColumnProps> = ({ date, column, tasks, title, dat
               style={{
                 background: 'transparent',
                 border: 'none',
-                borderBottom: '1px solid var(--accent-gold)',
+                borderBottom: '1px solid var(--accent-sky)',
                 color: 'var(--text-primary)',
-                fontFamily: 'var(--font-mono)',
+                fontFamily: 'var(--font-sans)',
                 padding: 'var(--space-1) 0',
                 width: '100%',
                 outline: 'none',
-                caretColor: 'var(--accent-gold)',
+                caretColor: 'var(--accent-sky)',
                 marginBottom: 'var(--space-2)',
               }}
             />
@@ -147,10 +147,10 @@ const TaskColumn: React.FC<TaskColumnProps> = ({ date, column, tasks, title, dat
                   className="font-caption"
                   style={{
                     flex: 1,
-                    background: 'var(--bg-tertiary)',
+                    background: 'var(--bg-secondary)',
                     border: '1px solid var(--border-primary)',
                     color: 'var(--text-primary)',
-                    fontFamily: 'var(--font-mono)',
+                    fontFamily: 'var(--font-sans)',
                     padding: 'var(--space-1)',
                   }}
                 >
@@ -176,10 +176,10 @@ const TaskColumn: React.FC<TaskColumnProps> = ({ date, column, tasks, title, dat
                     className="font-caption"
                     style={{
                       width: '60px',
-                      background: 'var(--bg-tertiary)',
+                      background: 'var(--bg-secondary)',
                       border: '1px solid var(--border-primary)',
                       color: 'var(--text-primary)',
-                      fontFamily: 'var(--font-mono)',
+                      fontFamily: 'var(--font-sans)',
                       padding: 'var(--space-1)',
                     }}
                   />
@@ -188,10 +188,10 @@ const TaskColumn: React.FC<TaskColumnProps> = ({ date, column, tasks, title, dat
                   onClick={handleAdd}
                   className="font-caption"
                   style={{
-                    background: 'var(--bg-tertiary)',
-                    border: '1px solid var(--accent-gold)',
-                    color: 'var(--accent-gold)',
-                    fontFamily: 'var(--font-mono)',
+                    background: 'var(--bg-secondary)',
+                    border: '1px solid var(--accent-sky)',
+                    color: 'var(--accent-sky)',
+                    fontFamily: 'var(--font-sans)',
                     padding: 'var(--space-1) var(--space-2)',
                     cursor: 'pointer',
                     whiteSpace: 'nowrap',
@@ -211,7 +211,7 @@ const TaskColumn: React.FC<TaskColumnProps> = ({ date, column, tasks, title, dat
               border: 'none',
               color: 'var(--text-muted)',
               cursor: 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               width: '100%',
               textAlign: 'center',
               padding: 'var(--space-1)',

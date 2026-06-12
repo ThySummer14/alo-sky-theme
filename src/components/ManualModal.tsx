@@ -71,7 +71,7 @@ const ManualModal: React.FC<ManualModalProps> = ({ isOpen, onClose }) => {
             flexShrink: 0,
           }}
         >
-          <span className="font-h2" style={{ color: 'var(--accent-gold)' }}>
+          <span className="font-h2" style={{ color: 'var(--accent-sky)' }}>
             {systemCopy.manual.title}
           </span>
           <button
@@ -82,12 +82,12 @@ const ManualModal: React.FC<ManualModalProps> = ({ isOpen, onClose }) => {
               border: 'none',
               color: 'var(--text-secondary)',
               cursor: 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               padding: 'var(--space-1) var(--space-2)',
               lineHeight: 1,
             }}
             onMouseEnter={(e) => {
-              e.currentTarget.style.color = 'var(--accent-gold)';
+              e.currentTarget.style.color = 'var(--accent-sky)';
             }}
             onMouseLeave={(e) => {
               e.currentTarget.style.color = 'var(--text-secondary)';
@@ -144,7 +144,7 @@ const ManualModal: React.FC<ManualModalProps> = ({ isOpen, onClose }) => {
               border: '1px solid var(--border-primary)',
               color: 'var(--text-secondary)',
               cursor: 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               textTransform: 'uppercase',
               padding: 'var(--space-1) var(--space-3)',
             }}

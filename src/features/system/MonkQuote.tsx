@@ -5,7 +5,7 @@ import { systemCopy } from '../../copy/system-copy';
 
 const LEVEL_COLORS: Record<number, string> = {
   1: 'var(--text-secondary)',
-  2: 'var(--accent-gold)',
+  2: 'var(--accent-sky)',
   3: 'var(--accent-danger)',
 };
 

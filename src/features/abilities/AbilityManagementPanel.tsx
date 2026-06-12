@@ -63,7 +63,7 @@ const AbilityManagementPanel: React.FC = () => {
             border: '1px solid var(--border-primary)',
             marginBottom: 'var(--space-2)',
             padding: 'var(--space-2)',
-            backgroundColor: 'var(--bg-tertiary)',
+            backgroundColor: 'var(--bg-secondary)',
           }}
         >
           {editingId === ability.id ? (
@@ -77,12 +77,12 @@ const AbilityManagementPanel: React.FC = () => {
                   flex: 1,
                   background: 'transparent',
                   border: 'none',
-                  borderBottom: '1px solid var(--accent-gold)',
+                  borderBottom: '1px solid var(--accent-sky)',
                   color: 'var(--text-primary)',
-                  fontFamily: 'var(--font-mono)',
+                  fontFamily: 'var(--font-sans)',
                   padding: 'var(--space-1)',
                   outline: 'none',
-                  caretColor: 'var(--accent-gold)',
+                  caretColor: 'var(--accent-sky)',
                 }}
               />
               <input
@@ -95,7 +95,7 @@ const AbilityManagementPanel: React.FC = () => {
                   background: 'var(--bg-secondary)',
                   border: '1px solid var(--border-primary)',
                   color: 'var(--text-primary)',
-                  fontFamily: 'var(--font-mono)',
+                  fontFamily: 'var(--font-sans)',
                   padding: 'var(--space-1)',
                 }}
               />
@@ -104,7 +104,7 @@ const AbilityManagementPanel: React.FC = () => {
                 className="font-caption"
                 style={{
                   background: 'none', border: 'none', color: 'var(--text-secondary)',
-                  cursor: 'pointer', fontFamily: 'var(--font-mono)',
+                  cursor: 'pointer', fontFamily: 'var(--font-sans)',
                   transition: `color var(--duration-instant) var(--ease-instant)`,
                 }}
                 onMouseEnter={(e) => { e.currentTarget.style.color = 'var(--accent-success)'; }}
@@ -116,7 +116,7 @@ const AbilityManagementPanel: React.FC = () => {
           ) : (
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
               <div>
-                <span className="font-body" style={{ fontWeight: 600, color: 'var(--accent-gold)' }}>
+                <span className="font-body" style={{ fontWeight: 600, color: 'var(--accent-sky)' }}>
                   {ability.name}
                 </span>
                 <span className="font-caption" style={{ color: 'var(--text-muted)', marginLeft: 'var(--space-2)' }}>
@@ -130,7 +130,7 @@ const AbilityManagementPanel: React.FC = () => {
                   className="font-caption"
                   style={{
                     background: 'none', border: 'none', color: 'var(--text-secondary)',
-                    cursor: 'pointer', fontFamily: 'var(--font-mono)',
+                    cursor: 'pointer', fontFamily: 'var(--font-sans)',
                     transition: `color var(--duration-instant) var(--ease-instant)`,
                   }}
                   onMouseEnter={(e) => { e.currentTarget.style.color = 'var(--text-primary)'; }}
@@ -143,7 +143,7 @@ const AbilityManagementPanel: React.FC = () => {
                   className="font-caption"
                   style={{
                     background: 'none', border: 'none', color: 'var(--accent-danger)',
-                    cursor: 'pointer', fontFamily: 'var(--font-mono)',
+                    cursor: 'pointer', fontFamily: 'var(--font-sans)',
                     transition: `color var(--duration-instant) var(--ease-instant)`,
                   }}
                   onMouseEnter={(e) => { e.currentTarget.style.color = 'var(--text-primary)'; }}
@@ -164,7 +164,7 @@ const AbilityManagementPanel: React.FC = () => {
             className="font-caption"
             style={{
               background: 'none', border: 'none', color: 'var(--text-muted)',
-              cursor: 'pointer', fontFamily: 'var(--font-mono)',
+              cursor: 'pointer', fontFamily: 'var(--font-sans)',
               marginTop: 'var(--space-1)', width: '100%', textAlign: 'left',
               transition: `color var(--duration-instant) var(--ease-instant)`,
             }}
@@ -186,7 +186,7 @@ const AbilityManagementPanel: React.FC = () => {
                     className="font-caption"
                     style={{
                       background: 'none', border: 'none', color: 'var(--accent-danger)',
-                      cursor: 'pointer', fontFamily: 'var(--font-mono)',
+                      cursor: 'pointer', fontFamily: 'var(--font-sans)',
                       transition: `color var(--duration-instant) var(--ease-instant)`,
                     }}
                     onMouseEnter={(e) => { e.currentTarget.style.color = 'var(--text-primary)'; }}
@@ -208,7 +208,7 @@ const AbilityManagementPanel: React.FC = () => {
                   className="font-caption"
                   style={{
                     flex: 1, background: 'var(--bg-secondary)', border: '1px solid var(--border-primary)',
-                    color: 'var(--text-primary)', fontFamily: 'var(--font-mono)',
+                    color: 'var(--text-primary)', fontFamily: 'var(--font-sans)',
                     padding: 'var(--space-1)',
                   }}
                 />
@@ -220,7 +220,7 @@ const AbilityManagementPanel: React.FC = () => {
                   className="font-caption"
                   style={{
                     width: '50px', background: 'var(--bg-secondary)', border: '1px solid var(--border-primary)',
-                    color: 'var(--text-primary)', fontFamily: 'var(--font-mono)',
+                    color: 'var(--text-primary)', fontFamily: 'var(--font-sans)',
                     padding: 'var(--space-1)',
                   }}
                 />
@@ -229,7 +229,7 @@ const AbilityManagementPanel: React.FC = () => {
                   className="font-caption"
                   style={{
                     background: 'none', border: 'none', color: 'var(--text-secondary)',
-                    cursor: 'pointer', fontFamily: 'var(--font-mono)',
+                    cursor: 'pointer', fontFamily: 'var(--font-sans)',
                     transition: `color var(--duration-instant) var(--ease-instant)`,
                   }}
                   onMouseEnter={(e) => { e.currentTarget.style.color = 'var(--accent-success)'; }}
@@ -253,9 +253,9 @@ const AbilityManagementPanel: React.FC = () => {
             placeholder="能力名称"
             className="font-body"
             style={{
-              flex: 1, background: 'transparent', border: 'none', borderBottom: '1px solid var(--accent-gold)',
-              color: 'var(--text-primary)', fontFamily: 'var(--font-mono)',
-              padding: 'var(--space-1)', outline: 'none', caretColor: 'var(--accent-gold)',
+              flex: 1, background: 'transparent', border: 'none', borderBottom: '1px solid var(--accent-sky)',
+              color: 'var(--text-primary)', fontFamily: 'var(--font-sans)',
+              padding: 'var(--space-1)', outline: 'none', caretColor: 'var(--accent-sky)',
             }}
           />
           <input
@@ -265,8 +265,8 @@ const AbilityManagementPanel: React.FC = () => {
             placeholder="满分"
             className="font-caption"
             style={{
-              width: '70px', background: 'var(--bg-tertiary)', border: '1px solid var(--border-primary)',
-              color: 'var(--text-primary)', fontFamily: 'var(--font-mono)',
+              width: '70px', background: 'var(--bg-secondary)', border: '1px solid var(--border-primary)',
+              color: 'var(--text-primary)', fontFamily: 'var(--font-sans)',
               padding: 'var(--space-1)',
             }}
           />
@@ -275,7 +275,7 @@ const AbilityManagementPanel: React.FC = () => {
             className="font-caption"
             style={{
               background: 'none', border: 'none', color: 'var(--text-secondary)',
-              cursor: 'pointer', fontFamily: 'var(--font-mono)',
+              cursor: 'pointer', fontFamily: 'var(--font-sans)',
               transition: `color var(--duration-instant) var(--ease-instant)`,
             }}
             onMouseEnter={(e) => { e.currentTarget.style.color = 'var(--accent-success)'; }}
@@ -288,7 +288,7 @@ const AbilityManagementPanel: React.FC = () => {
             className="font-caption"
             style={{
               background: 'none', border: 'none', color: 'var(--text-muted)',
-              cursor: 'pointer', fontFamily: 'var(--font-mono)',
+              cursor: 'pointer', fontFamily: 'var(--font-sans)',
               transition: `color var(--duration-instant) var(--ease-instant)`,
             }}
             onMouseEnter={(e) => { e.currentTarget.style.color = 'var(--text-primary)'; }}
@@ -303,7 +303,7 @@ const AbilityManagementPanel: React.FC = () => {
           className="font-caption"
           style={{
             background: 'none', border: 'none', color: 'var(--text-muted)',
-            cursor: 'pointer', fontFamily: 'var(--font-mono)',
+            cursor: 'pointer', fontFamily: 'var(--font-sans)',
             marginTop: 'var(--space-2)', width: '100%', textAlign: 'left',
             textTransform: 'uppercase',
             transition: `color var(--duration-instant) var(--ease-instant)`,

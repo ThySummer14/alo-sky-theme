@@ -71,21 +71,22 @@ function App() {
     <div
       style={{
         minHeight: '100vh',
-        backgroundColor: 'transparent',
+        backgroundColor: 'var(--bg-primary)',
         color: 'var(--text-primary)',
-        fontFamily: "var(--font-mono)",
+        fontFamily: 'var(--font-sans)',
       }}
     >
       {/* Navigation Bar */}
       <nav
         style={{
-          height: '48px',
+          height: '52px',
           borderBottom: '1px solid var(--border-strong)',
           padding: '0 32px',
           display: 'flex',
           justifyContent: 'space-between',
           alignItems: 'center',
-          backgroundColor: 'var(--bg-primary)',
+          backgroundColor: 'var(--bg-elevated)',
+          boxShadow: 'var(--shadow-card)',
         }}
       >
         <div
@@ -118,20 +119,18 @@ function App() {
             style={{
               background: 'none',
               border: 'none',
-              color: page === 'actionDesk' ? 'var(--accent-gold)' : 'var(--text-secondary)',
+              color: page === 'actionDesk' ? 'var(--accent-sky-deep)' : 'var(--text-secondary)',
               cursor: 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               padding: 'var(--space-1) var(--space-2)',
-              transition: `color var(--duration-instant) var(--ease-instant)`,
+              transition: `color var(--transition-fast)`,
             }}
             onMouseEnter={(e) => {
-              if (page !== 'actionDesk') {
-                e.currentTarget.style.color = 'var(--text-primary)';
-              }
+              if (page !== 'actionDesk') e.currentTarget.style.color = 'var(--text-primary)';
             }}
             onMouseLeave={(e) => {
               e.currentTarget.style.color =
-                page === 'actionDesk' ? 'var(--accent-gold)' : 'var(--text-secondary)';
+                page === 'actionDesk' ? 'var(--accent-sky-deep)' : 'var(--text-secondary)';
             }}
           >
             {page === 'actionDesk' ? '[行动台]' : ' 行动台 '}
@@ -143,20 +142,18 @@ function App() {
             style={{
               background: 'none',
               border: 'none',
-              color: page === 'reviewArchive' ? 'var(--accent-gold)' : 'var(--text-secondary)',
+              color: page === 'reviewArchive' ? 'var(--accent-sky-deep)' : 'var(--text-secondary)',
               cursor: 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               padding: 'var(--space-1) var(--space-2)',
-              transition: `color var(--duration-instant) var(--ease-instant)`,
+              transition: `color var(--transition-fast)`,
             }}
             onMouseEnter={(e) => {
-              if (page !== 'reviewArchive') {
-                e.currentTarget.style.color = 'var(--text-primary)';
-              }
+              if (page !== 'reviewArchive') e.currentTarget.style.color = 'var(--text-primary)';
             }}
             onMouseLeave={(e) => {
               e.currentTarget.style.color =
-                page === 'reviewArchive' ? 'var(--accent-gold)' : 'var(--text-secondary)';
+                page === 'reviewArchive' ? 'var(--accent-sky-deep)' : 'var(--text-secondary)';
             }}
           >
             {page === 'reviewArchive' ? '[回顾档案]' : ' 回顾档案 '}
@@ -167,20 +164,18 @@ function App() {
             style={{
               background: 'none',
               border: 'none',
-              color: page === 'system' ? 'var(--accent-gold)' : 'var(--text-secondary)',
+              color: page === 'system' ? 'var(--accent-sky-deep)' : 'var(--text-secondary)',
               cursor: 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               padding: 'var(--space-1) var(--space-2)',
-              transition: `color var(--duration-instant) var(--ease-instant)`,
+              transition: `color var(--transition-fast)`,
             }}
             onMouseEnter={(e) => {
-              if (page !== 'system') {
-                e.currentTarget.style.color = 'var(--text-primary)';
-              }
+              if (page !== 'system') e.currentTarget.style.color = 'var(--text-primary)';
             }}
             onMouseLeave={(e) => {
               e.currentTarget.style.color =
-                page === 'system' ? 'var(--accent-gold)' : 'var(--text-secondary)';
+                page === 'system' ? 'var(--accent-sky-deep)' : 'var(--text-secondary)';
             }}
             title={aloCopy.nav.systemHover}
           >
@@ -199,16 +194,12 @@ function App() {
               border: 'none',
               color: 'var(--text-secondary)',
               cursor: 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               padding: 'var(--space-1) var(--space-2)',
-              transition: `color var(--duration-instant) var(--ease-instant)`,
+              transition: `color var(--transition-fast)`,
             }}
-            onMouseEnter={(e) => {
-              e.currentTarget.style.color = 'var(--text-primary)';
-            }}
-            onMouseLeave={(e) => {
-              e.currentTarget.style.color = 'var(--text-secondary)';
-            }}
+            onMouseEnter={(e) => { e.currentTarget.style.color = 'var(--text-primary)'; }}
+            onMouseLeave={(e) => { e.currentTarget.style.color = 'var(--text-secondary)'; }}
             title={aloCopy.nav.themeHover}
           >
             {config.theme === 'dark' ? '[◐]' : '[◑]'}
@@ -220,33 +211,29 @@ function App() {
         <div
           style={{
             backgroundColor: 'var(--accent-danger)',
-            color: 'var(--bg-primary)',
+            color: '#fff',
             padding: 'var(--space-2) var(--space-4)',
             textAlign: 'center',
-            fontFamily: 'var(--font-mono)',
-            fontSize: '12px',
+            fontFamily: 'var(--font-sans)',
+            fontSize: 'var(--font-xs)',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
             gap: 'var(--space-3)',
           }}
         >
-          <span>
-            ⚠ 数据体积接近上限，建议导出备份并清理历史数据
-          </span>
+          <span>⚠ 数据体积接近上限，建议导出备份并清理历史数据</span>
           <button
-            onClick={() => {
-              setPage('system');
-              setStorageWarning(false);
-            }}
+            onClick={() => { setPage('system'); setStorageWarning(false); }}
             style={{
-              background: 'var(--bg-primary)',
-              border: 'none',
-              color: 'var(--accent-danger)',
+              background: 'rgba(255,255,255,0.2)',
+              border: '1px solid rgba(255,255,255,0.4)',
+              color: '#fff',
               cursor: 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               padding: '2px var(--space-2)',
-              fontSize: '12px',
+              fontSize: 'var(--font-xs)',
+              borderRadius: 'var(--radius-sm)',
             }}
           >
             [导出并清理]
@@ -256,11 +243,11 @@ function App() {
             style={{
               background: 'none',
               border: 'none',
-              color: 'var(--bg-primary)',
+              color: '#fff',
               cursor: 'pointer',
-              fontFamily: 'var(--font-mono)',
+              fontFamily: 'var(--font-sans)',
               padding: '2px var(--space-2)',
-              fontSize: '12px',
+              fontSize: 'var(--font-xs)',
               opacity: 0.8,
             }}
           >
@@ -286,11 +273,12 @@ function App() {
           left: 0,
           right: 0,
           padding: 'var(--space-3) var(--space-6)',
-          backgroundColor: 'var(--bg-secondary)',
+          backgroundColor: 'var(--bg-elevated)',
           borderTop: '1px solid var(--border-strong)',
+          boxShadow: 'var(--shadow-elevated)',
           color: 'var(--text-secondary)',
-          fontFamily: 'var(--font-mono)',
-          fontSize: '12px',
+          fontFamily: 'var(--font-sans)',
+          fontSize: 'var(--font-xs)',
           textAlign: 'center',
           opacity: 0,
           transform: 'translateY(100%)',

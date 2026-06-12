@@ -52,7 +52,7 @@ const EntertainmentPanel: React.FC = () => {
                 border: 'none',
                 color: 'var(--accent-danger)',
                 cursor: 'pointer',
-                fontFamily: 'var(--font-mono)',
+                fontFamily: 'var(--font-sans)',
                 transition: `color var(--duration-instant) var(--ease-instant)`,
               }}
               onMouseEnter={(e) => {
@@ -95,14 +95,14 @@ const EntertainmentPanel: React.FC = () => {
           style={{
             background: 'transparent',
             border: 'none',
-            borderBottom: '1px solid var(--accent-gold)',
+            borderBottom: '1px solid var(--accent-sky)',
             color: 'var(--text-primary)',
-            fontFamily: 'var(--font-mono)',
+            fontFamily: 'var(--font-sans)',
             padding: 'var(--space-1) 0',
             width: '100%',
             marginTop: 'var(--space-2)',
             outline: 'none',
-            caretColor: 'var(--accent-gold)',
+            caretColor: 'var(--accent-sky)',
           }}
         />
       ) : (
@@ -114,7 +114,7 @@ const EntertainmentPanel: React.FC = () => {
             border: 'none',
             color: 'var(--text-muted)',
             cursor: 'pointer',
-            fontFamily: 'var(--font-mono)',
+            fontFamily: 'var(--font-sans)',
             marginTop: 'var(--space-2)',
             textTransform: 'uppercase',
             transition: `color var(--duration-instant) var(--ease-instant)`,

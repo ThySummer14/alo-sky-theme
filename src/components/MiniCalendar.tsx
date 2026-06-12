@@ -172,9 +172,9 @@ const MiniCalendar: React.FC<MiniCalendarProps> = ({ year, month }) => {
           let fontWeight: number = 400;
 
           if (!isCurrentMonth) {
-            color = 'var(--bg-tertiary)';
+            color = 'var(--bg-secondary)';
           } else if (isToday) {
-            bg = 'var(--accent-gold)';
+            bg = 'var(--accent-sky)';
             color = 'var(--bg-primary)';
             fontWeight = 600;
           } else if (status === 'has') {
@@ -186,7 +186,7 @@ const MiniCalendar: React.FC<MiniCalendarProps> = ({ year, month }) => {
           }
 
           if (isOver) {
-            bg = 'var(--accent-gold)';
+            bg = 'var(--accent-sky)';
             color = 'var(--bg-primary)';
           }
 
@@ -208,7 +208,7 @@ const MiniCalendar: React.FC<MiniCalendarProps> = ({ year, month }) => {
               }}
               onMouseEnter={(e) => {
                 if (isCurrentMonth && !isToday && !isOver) {
-                  e.currentTarget.style.backgroundColor = 'var(--bg-tertiary)';
+                  e.currentTarget.style.backgroundColor = 'var(--bg-secondary)';
                 }
               }}
               onMouseLeave={(e) => {
@@ -235,7 +235,7 @@ const MiniCalendar: React.FC<MiniCalendarProps> = ({ year, month }) => {
                         width: '5px',
                         height: '5px',
                         borderRadius: '0',
-                        backgroundColor: 'var(--accent-gold)',
+                        backgroundColor: 'var(--accent-sky)',
                         display: 'inline-block',
                       }}
                     />
@@ -270,7 +270,7 @@ const MiniCalendar: React.FC<MiniCalendarProps> = ({ year, month }) => {
       </div>
 
       <div className="font-caption" style={{ marginTop: 'var(--space-2)', color: 'var(--text-muted)' }}>
-        图例: ☑已写 ✗未写 <span style={{ display: 'inline-block', width: '5px', height: '5px', backgroundColor: 'var(--accent-gold)', verticalAlign: 'middle', marginLeft: '4px' }} />任务 <span style={{ display: 'inline-block', width: '5px', height: '5px', backgroundColor: 'var(--accent-success)', verticalAlign: 'middle', marginLeft: '4px' }} />事项 <span style={{ display: 'inline-block', width: '5px', height: '5px', backgroundColor: 'var(--text-secondary)', verticalAlign: 'middle', marginLeft: '4px' }} />习惯
+        图例: ☑已写 ✗未写 <span style={{ display: 'inline-block', width: '5px', height: '5px', backgroundColor: 'var(--accent-sky)', verticalAlign: 'middle', marginLeft: '4px' }} />任务 <span style={{ display: 'inline-block', width: '5px', height: '5px', backgroundColor: 'var(--accent-success)', verticalAlign: 'middle', marginLeft: '4px' }} />事项 <span style={{ display: 'inline-block', width: '5px', height: '5px', backgroundColor: 'var(--text-secondary)', verticalAlign: 'middle', marginLeft: '4px' }} />习惯
       </div>
 
       {/* Popup */}
@@ -294,7 +294,7 @@ const MiniCalendar: React.FC<MiniCalendarProps> = ({ year, month }) => {
           <div
             className="font-h3"
             style={{
-              color: 'var(--accent-gold)',
+              color: 'var(--accent-sky)',
               marginBottom: 'var(--space-3)',
               borderBottom: '1px solid var(--border-primary)',
               paddingBottom: 'var(--space-2)',
@@ -330,7 +330,7 @@ const MiniCalendar: React.FC<MiniCalendarProps> = ({ year, month }) => {
                       border: 'none',
                       color: 'var(--accent-danger)',
                       cursor: 'pointer',
-                      fontFamily: 'var(--font-mono)',
+                      fontFamily: 'var(--font-sans)',
                       padding: '0 var(--space-1)',
                     }}
                   >
@@ -376,7 +376,7 @@ const MiniCalendar: React.FC<MiniCalendarProps> = ({ year, month }) => {
                       border: 'none',
                       color: completed ? 'var(--accent-danger)' : 'var(--accent-success)',
                       cursor: 'pointer',
-                      fontFamily: 'var(--font-mono)',
+                      fontFamily: 'var(--font-sans)',
                       padding: '0 var(--space-1)',
                     }}
                   >
@@ -422,13 +422,13 @@ const MiniCalendar: React.FC<MiniCalendarProps> = ({ year, month }) => {
               style={{
                 background: 'transparent',
                 border: 'none',
-                borderBottom: '1px solid var(--accent-gold)',
+                borderBottom: '1px solid var(--accent-sky)',
                 color: 'var(--text-primary)',
-                fontFamily: 'var(--font-mono)',
+                fontFamily: 'var(--font-sans)',
                 padding: 'var(--space-1) 0',
                 width: '100%',
                 outline: 'none',
-                caretColor: 'var(--accent-gold)',
+                caretColor: 'var(--accent-sky)',
                 marginBottom: 'var(--space-2)',
               }}
             />
@@ -442,7 +442,7 @@ const MiniCalendar: React.FC<MiniCalendarProps> = ({ year, month }) => {
                   border: '1px solid var(--accent-success)',
                   color: 'var(--accent-success)',
                   cursor: 'pointer',
-                  fontFamily: 'var(--font-mono)',
+                  fontFamily: 'var(--font-sans)',
                   padding: 'var(--space-1) var(--space-2)',
                   transition: 'background-color var(--duration-instant), color var(--duration-instant)',
                 }}
@@ -463,20 +463,20 @@ const MiniCalendar: React.FC<MiniCalendarProps> = ({ year, month }) => {
                 style={{
                   flex: 1,
                   background: 'none',
-                  border: '1px solid var(--accent-gold)',
-                  color: 'var(--accent-gold)',
+                  border: '1px solid var(--accent-sky)',
+                  color: 'var(--accent-sky)',
                   cursor: 'pointer',
-                  fontFamily: 'var(--font-mono)',
+                  fontFamily: 'var(--font-sans)',
                   padding: 'var(--space-1) var(--space-2)',
                   transition: 'background-color var(--duration-instant), color var(--duration-instant)',
                 }}
                 onMouseEnter={(e) => {
-                  e.currentTarget.style.backgroundColor = 'var(--accent-gold)';
+                  e.currentTarget.style.backgroundColor = 'var(--accent-sky)';
                   e.currentTarget.style.color = 'var(--bg-primary)';
                 }}
                 onMouseLeave={(e) => {
                   e.currentTarget.style.backgroundColor = 'transparent';
-                  e.currentTarget.style.color = 'var(--accent-gold)';
+                  e.currentTarget.style.color = 'var(--accent-sky)';
                 }}
               >
                 加任务

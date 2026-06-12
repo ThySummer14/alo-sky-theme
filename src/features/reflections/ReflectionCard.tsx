@@ -50,7 +50,7 @@ const ReflectionCard: React.FC<ReflectionCardProps> = ({ reflection, onClick }) 
         <span className="font-h3" style={{ color: 'var(--text-primary)' }}>
           {reflection.date}
         </span>
-        {stars && <span style={{ color: 'var(--accent-gold)' }}>{stars}</span>}
+        {stars && <span style={{ color: 'var(--accent-sky)' }}>{stars}</span>}
       </div>
 
       {template && (
@@ -76,7 +76,7 @@ const ReflectionCard: React.FC<ReflectionCardProps> = ({ reflection, onClick }) 
             key={tag}
             className="font-caption"
             style={{
-              backgroundColor: 'var(--bg-tertiary)',
+              backgroundColor: 'var(--bg-secondary)',
               color: 'var(--text-secondary)',
               padding: 'var(--space-1) var(--space-2)',
               border: '1px solid var(--border-primary)',
