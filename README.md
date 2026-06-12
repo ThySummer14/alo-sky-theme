@@ -1,8 +1,45 @@
-# ASCII Life OS (ALO)
+# ALO Sky Theme — 晴空蓝 × 雪雾白
 
-[![Release](https://img.shields.io/github/v/release/maverickgao8848/matrix-life-os)](https://github.com/maverickgao8848/matrix-life-os/releases)
-[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS-blue)]()
-[![License](https://img.shields.io/github/license/maverickgao8848/matrix-life-os)](LICENSE)
+> 基于 [maverickgao8848/matrix-life-os](https://github.com/maverickgao8848/matrix-life-os) 的 UI 主题改版。
+
+原项目是一个很棒的本地优先人生管理系统（ASCII Life OS），我在其基础上对视觉风格做了完整重设计。
+
+## 改了什么
+
+| 维度 | 原版 | 本版 |
+|------|------|------|
+| Light 模式背景 | 深棕/羊皮纸 | 雪雾白 `#E6F7FF` |
+| Light 模式强调色 | 金色 `#d3a642` | 晴空蓝 `#89C2FF` |
+| Dark 模式背景 | 深棕 `#16120e` | 捣蓝色 `#113056` |
+| Dark 模式强调色 | 金色 | 清水色 `#91CFD5` |
+| 正文字体 | 全站等宽 (JetBrains Mono) | Inter/系统无衬线；等宽保留给数据/ASCII |
+| 边框策略 | 每个容器 1px 实线 | 减少 ~60%，用背景色差异 + 阴影分层 |
+| 设计系统 | 简单 CSS 变量 | Bootstrap 风格 `:root` token 体系 |
+
+## 致谢
+
+- 原项目: [maverickgao8848/matrix-life-os](https://github.com/maverickgao8848/matrix-life-os)
+- 设计理念、功能逻辑、数据架构均来自原作者
+- 本仓库仅修改了视觉表现层（CSS tokens + 组件内联样式）
+
+## 运行
+
+```bash
+git clone https://github.com/ThySummer14/alo-sky-theme.git
+cd alo-sky-theme
+npm install
+npm run dev
+```
+
+## 协议
+
+[MIT](LICENSE) — 同原项目
+
+---
+
+*以下为原项目 README：*
+
+---
 <img width="2723" height="1460" alt="image" src="https://github.com/user-attachments/assets/d01b7cae-9011-49b7-9912-351117f597e8" />
 <img width="2587" height="1505" alt="image" src="https://github.com/user-attachments/assets/60664ef6-87a8-4636-8f54-0febf8f4dcec" />
 
