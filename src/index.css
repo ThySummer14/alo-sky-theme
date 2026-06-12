@@ -106,29 +106,35 @@
   --transition-normal: var(--duration-normal) ease;
 }
 
-/* Dark mode override — keeps old dark parchment feel if user switches */
+/* Dark mode — 捣蓝色 (#113056) × 清水色 (#91CFD5) */
 html[data-theme="dark"] {
-  --bg-primary:   #16120e;
-  --bg-secondary: #211a13;
-  --bg-tertiary:  #2b2319;
-  --bg-elevated:  #362c20;
+  --bg-primary:   #0d2440;   /* deepest navy base */
+  --bg-secondary: #113056;   /* 捣蓝色 — card surfaces */
+  --bg-tertiary:  #163a66;   /* slightly lifted */
+  --bg-elevated:  #1c4578;   /* elevated panels */
 
-  --text-primary:   #eadfc8;
-  --text-secondary: #c8b99d;
-  --text-muted:     #a79a83;
+  --text-primary:   #e4f0f8;  /* cool white */
+  --text-secondary: #a8c8d8;  /* soft blue-gray */
+  --text-muted:     #6a8fa8;  /* muted slate */
 
-  --accent-gold:    #cba74f;
-  --accent-sky:     #cba74f;
-  --accent-success: #8bbf8f;
-  --accent-danger:  #d67770;
+  --accent-gold:    #91CFD5;  /* 清水色 — primary accent in dark mode */
+  --accent-sky:     #91CFD5;
+  --accent-sky-deep:#b8e2e6;  /* lighter for hover in dark */
+  --accent-success: #7ecba4;
+  --accent-danger:  #e07070;
 
-  --border-primary: #382e23;
-  --border-strong:  #4a3d2d;
-  --border-hover:   #6f604c;
+  --border-primary: #1c4070;  /* subtle hairline */
+  --border-strong:  #2a5090;  /* structural dividers */
+  --border-hover:   #3a6aaa;  /* hover state */
 
-  --shadow-card:     0 1px 3px rgba(0,0,0,0.3);
-  --shadow-elevated: 0 4px 12px rgba(0,0,0,0.4);
-  --shadow-panel:    0 2px 8px rgba(0,0,0,0.25);
+  --color-sky-pale: #1a3d6a;  /* hover bg in dark */
+  --color-border:   #2a5090;
+  --color-border-hover: #3a6aaa;
+  --color-divider:  #1c4070;
+
+  --shadow-card:     0 1px 3px rgba(0,0,0,0.4);
+  --shadow-elevated: 0 4px 12px rgba(0,0,0,0.5);
+  --shadow-panel:    0 2px 8px rgba(0,0,0,0.35);
 }
 
 /* Smooth theme transitions */

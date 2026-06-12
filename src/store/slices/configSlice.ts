@@ -21,7 +21,7 @@ export const createConfigSlice: StateCreator<ConfigSlice> = (set) => ({
   config: {
     currentWeekStart: getWeekStart(),
     lastVisitDate: getTodayString(),
-    theme: 'dark',
+    theme: 'light',
     taskColumnWidth: 260,
   },
 

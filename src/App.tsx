@@ -24,7 +24,7 @@ function App() {
   const lastWordsRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    const theme = config.theme ?? 'dark';
+    const theme = config.theme ?? 'light';
     document.documentElement.dataset.theme = theme;
   }, [config.theme]);
 
