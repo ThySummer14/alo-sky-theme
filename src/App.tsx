@@ -71,7 +71,7 @@ function App() {
     <div
       style={{
         minHeight: '100vh',
-        backgroundColor: 'var(--bg-primary)',
+        backgroundColor: 'transparent',
         color: 'var(--text-primary)',
         fontFamily: "var(--font-mono)",
       }}

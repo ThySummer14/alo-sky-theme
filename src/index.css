@@ -12,23 +12,27 @@
   /* --- Color System: Dark Mode (Default) --- */
   --bg-primary: #16120e;
   --bg-secondary: #211a13;
-  --bg-tertiary: #2d251b;
+  --bg-tertiary: #2b2319;
+  --bg-elevated: #362c20;
 
   --text-primary: #eadfc8;
   --text-secondary: #c8b99d;
   --text-muted: #a79a83;
 
-  --accent-gold: #d3a642;
+  --accent-gold: #cba74f;
   --accent-success: #8bbf8f;
   --accent-danger: #d67770;
 
-  --border-primary: #6f604c;
-  --border-hover: #9a876b;
+  /* Border hierarchy: hairline at rest, brighter on hover, strong for structural dividers */
+  --border-primary: #382e23;
+  --border-strong: #4a3d2d;
+  --border-hover: #6f604c;
 
   /* --- Color System: Light Mode --- */
   --bg-primary-light: #d8d0bf;
   --bg-secondary-light: #ccc2af;
   --bg-tertiary-light: #bfb39d;
+  --bg-elevated-light: #b3a78f;
 
   --text-primary-light: #14110d;
   --text-secondary-light: #3d3327;
@@ -38,8 +42,9 @@
   --accent-success-light: #2a5d3a;
   --accent-danger-light: #842d2a;
 
-  --border-primary-light: #776b59;
-  --border-hover-light: #4f4639;
+  --border-primary-light: #b0a48c;
+  --border-strong-light: #998c72;
+  --border-hover-light: #6b5f49;
 
   /* --- Typography --- */
   --font-mono: 'JetBrains Mono', 'Sarasa Mono SC', 'Maple Mono NF CN', 'Microsoft YaHei UI', Consolas, monospace;
@@ -76,6 +81,7 @@ html[data-theme="light"] {
   --bg-primary: var(--bg-primary-light);
   --bg-secondary: var(--bg-secondary-light);
   --bg-tertiary: var(--bg-tertiary-light);
+  --bg-elevated: var(--bg-elevated-light);
   --text-primary: var(--text-primary-light);
   --text-secondary: var(--text-secondary-light);
   --text-muted: var(--text-muted-light);
@@ -83,6 +89,7 @@ html[data-theme="light"] {
   --accent-success: var(--accent-success-light);
   --accent-danger: var(--accent-danger-light);
   --border-primary: var(--border-primary-light);
+  --border-strong: var(--border-strong-light);
   --border-hover: var(--border-hover-light);
 }
 
@@ -130,7 +137,7 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Ancient mural fragment texture overlay */
+/* Ancient mural fragment texture overlay — sits behind all content */
 body::before {
   content: '';
   position: fixed;
@@ -138,9 +145,9 @@ body::before {
   background-image: url('app://resources/background.webp');
   background-size: cover;
   background-position: center top;
-  opacity: 0.08;
+  opacity: 0.05;
   pointer-events: none;
-  z-index: 9999;
+  z-index: -1;
   mix-blend-mode: normal;
   filter: brightness(0.5) saturate(0.7);
 }
